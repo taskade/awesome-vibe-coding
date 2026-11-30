@@ -802,6 +802,7 @@ Pre-configured projects optimized for vibe coding workflows.
 | [create-t3-app](https://create.t3.gg/) | Next.js + tRPC | Type-safe full-stack. Great AI context from TypeScript. |
 | [Wasp](https://wasp.sh/) | React + Node | Full-stack framework with AI code generation features built in. |
 | [Kiro Boilerplates](https://github.com/topics/kiro-ide) | Various | Community templates for Amazon Kiro spec-driven development. |
+| [next-vibe](https://github.com/techfreaque/next-vibe) | Next.js/TanStack + Bun + Drizzle | One `definition.ts` per feature becomes the web UI, CLI command, MCP tool and AI tool, so a coding agent edits one typed contract instead of five implementations. |
 
 ---
 
