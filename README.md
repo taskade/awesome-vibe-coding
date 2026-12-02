@@ -979,7 +979,7 @@ The most common objection to vibe coding is "the app demos well and ships insecu
 | [VibeSitter](https://vibesitter.app) | Free scan; paid monitoring | Read-only Supabase security checks | Scans public app surfaces and, after read-only OAuth, Supabase RLS and auth settings; findings include SQL/config fixes and an AI-tool prompt. |
 | [AsItIs](https://github.com/Katta041/asitis-agent-tools) | Free (MIT) | Checking agent instruction files | Read-only linter for CLAUDE.md, AGENTS.md, SKILL.md, Cursor rules and Copilot instructions that flags text hidden in HTML comments or invisible characters, files the agent never loads, broken `@` imports and vendor size limits, and runs as a CLI (`npx -y asitis lint`), GitHub Action or MCP server. |
 | [Speakeasy Control Plane](https://www.speakeasy.com/product/ai-control-plane) | Open source (AGPL-3.0), pay-as-you-go hosting | MCP access governance | Governs which MCP tools coding agents can call, with permissions tied to your identity provider, a policy check on every action, and a searchable log of every tool call. |
-| [DevLab MCP Scanner](https://github.com/devlab-group/mcp-scanner) | Free (Apache-2.0) | Checking MCP servers before agents use them | Traces tool inputs to command, file and network sinks in an MCP server's source code, npm or PyPI package or live endpoint, flags servers reachable without a login, and reports what it could not check. |
+| [DevLab MCP Scanner](https://github.com/devlab-group/mcp-scanner) | Free (Apache-2.0) | Checking MCP servers before agents use them | In an MCP server's source code or npm/PyPI package it traces tool inputs to command, file and network sinks; on a live endpoint it checks whether a login is enforced; it also reports what it could not check. |
 
 ---
 
