@@ -192,7 +192,7 @@ Describe what you need in plain English and **Taskade Genesis** ships a working 
 | I want to… | Clone this live app | What you get — no code |
 |------------|---------------------|------------------------|
 | **Run a CRM** | [Client Connect Dashboard →](https://www.taskade.com/app/client-connect-dashboard-avl35iqxc8t7wk3e) | A contact database and pipeline stages, plus an agent that logs activity and drafts follow-ups |
-| **Give clients their own login** | [Client Portal Nexus →](https://www.taskade.com/app/client-portal-nexus-1s4lv2y3jb9z7zpf) | A branded portal where each client signs in for tracking, docs, and updates. You match records to each login, so each client sees only their own |
+| **Give clients their own login** | [Client Portal Nexus →](https://www.taskade.com/app/client-portal-nexus-1s4lv2y3jb9z7zpf) | A branded portal where each client signs in for tracking, docs, and updates. Turn on **Private entries** so that each client sees only their own rows, and test with a second account |
 | **Track inventory** | [Inventory Management →](https://www.taskade.com/app/inventory-management-dashboard-94o8cjl33yz7z8ke) | Stock levels with low-stock alerts that email your suppliers automatically |
 | **Build an internal tool** | [Team Capacity Planner →](https://www.taskade.com/app/team-capacity-planner-qttq6maivthotsm4) | A who's-doing-what database your whole team updates together in real time |
 | **Stand up a dashboard** | [Growth Dashboard →](https://www.taskade.com/app/growth-dashboard-h42is85vu180almu) | Live metrics shown as charts, lists, and boards over one shared database |
