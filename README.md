@@ -593,6 +593,7 @@ Connect apps and automate workflows with AI. [Advanced automation workflows →]
 | [Gumloop](https://www.gumloop.com/) | Free tier | Visual workflows | AI-powered workflow automation. 4M+ workflows processed daily. Visual builder for non-technical users. |
 | [CodeWords](https://www.codewords.ai/) | Free tier | Chat-based automation | Describe automations in plain language. 2,700+ integrations. AI assistant builds, tests, and deploys workflows. |
 | [Activepieces](https://www.activepieces.com/) | Free | Open source | Open-source Zapier alternative with AI. |
+| [Orkas](https://orkas.ai/?source=gh_taskadevibe) | Free desktop app; optional paid services | Project-based agent workflows | Coordinate specialist agents and schedule recurring project work on an assigned desktop using authorized connectors. |
 
 ---
 
