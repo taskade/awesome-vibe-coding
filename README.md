@@ -1376,16 +1376,34 @@ Not sure where to begin? Pick your role, clone a working app, and make it yours 
 
 > **150,000+ apps generated. 3 million+ automations executed.** [Browse all App Kits →](https://www.taskade.com/apps) · [All categories →](https://www.taskade.com/apps/categories)
 
-| Job in this list | Clone a kit | Browse the shelf |
-|------------------|-------------|------------------|
-| Sales & CRM | [Neon CRM](https://www.taskade.com/app/neon-crm-dashboard-nsrm12wns3e1cgni) | [CRMs](https://www.taskade.com/apps/crms) · [Sales](https://www.taskade.com/apps/sales) |
-| Support | [Support Workflow](https://www.taskade.com/app/support-workflow-manager-s4pf46i9wi60h0rv) | [Helpdesks](https://www.taskade.com/apps/helpdesks) · [Support](https://www.taskade.com/apps/support) |
-| Marketing | [Content Calendar](https://www.taskade.com/app/content-calendar-planner-ss76awzhp5pk9qfz) | [Marketing](https://www.taskade.com/apps/marketing) · [Content](https://www.taskade.com/apps/content) |
-| Ops | [Sprint Tracker](https://www.taskade.com/app/sprint-tracker-3ma7stybxdi5rck4) | [Operations](https://www.taskade.com/apps/operations) · [Trackers](https://www.taskade.com/apps/trackers) |
-| People / HR | [Recruitment](https://www.taskade.com/app/recruitment-workflow-b3by4yg754xrdjut) | [HR](https://www.taskade.com/apps/hr) · [Recruiting](https://www.taskade.com/apps/recruiting) |
-| Founder / Finance | [Invoice Generator](https://www.taskade.com/app/invoice-generator-v71ywf2zs5bu9a5m) | [Finance](https://www.taskade.com/apps/finance) · [Invoices](https://www.taskade.com/apps/invoices) |
-| Dashboards | [Growth Dashboard](https://www.taskade.com/app/growth-dashboard-h42is85vu180almu) | [Dashboards](https://www.taskade.com/apps/dashboards) |
-| Chatbots | [Research Bot](https://www.taskade.com/app/research-chat-bot-ckhj4d7yyntrkyb8) | [Chatbots](https://www.taskade.com/apps/chatbots) |
+#### Apps by category
+
+Every App Kit is a working app built with Taskade Genesis. Pick a category to see its kits, then clone one and make it yours.
+
+| Category | What you can clone | Link |
+|----------|--------------------|------|
+| CRMs | Contacts, deals, and a sales pipeline with follow-up automations. | [AI CRM App Templates](https://www.taskade.com/apps/crms) |
+| Invoices | Invoices with payment tracking and follow-ups on late payments. | [Invoice App Templates](https://www.taskade.com/apps/invoices) |
+| Dashboards | Live dashboards for KPIs, sales, fleet, inventory, or finance. | [AI Dashboard Templates](https://www.taskade.com/apps/dashboards) |
+| Commerce | Orders, stock, and customers of a small store in one app. | [Commerce App Templates](https://www.taskade.com/apps/commerce) |
+| Sales | Sales pipelines, lead capture, and pricing calculators. | [Sales App Templates](https://www.taskade.com/apps/sales) |
+| Finance | Expense trackers, investor dashboards, and budget reviews. | [Finance App Templates](https://www.taskade.com/apps/finance) |
+| Inventory | Stock counts, reorder alerts, purchase orders, and supplier lists. | [Inventory Management App Templates](https://www.taskade.com/apps/inventory) |
+| Client portals | Client portals with sign-in, shared files, requests, and status updates. | [Client Portal Templates](https://www.taskade.com/apps/portals) |
+| Booking | Booking pages for appointments, classes, and calls. | [Booking App Templates](https://www.taskade.com/apps/booking) |
+| Operations | Maintenance trackers, capacity planners, and inspection checklists. | [Operations App Templates](https://www.taskade.com/apps/operations) |
+| Projects | Project plans, trackers, and client portals for one team or many. | [Project App Templates](https://www.taskade.com/apps/projects) |
+| Forms | Forms for bookings, surveys, intake, and lead capture. | [AI Form Builder Templates](https://www.taskade.com/apps/forms) |
+| Workflows | Approvals, intake queues, and hand-offs. | [Workflow App Templates](https://www.taskade.com/apps/workflows) |
+| HR | Onboarding, recruiting, team capacity, and timesheets. | [HR App Templates](https://www.taskade.com/apps/hr) |
+| Helpdesks | Support workflows, support chat portals, and IT helpdesks. | [Helpdesk App Templates](https://www.taskade.com/apps/helpdesks) |
+| Marketing | Content calendars, campaign planners, and landing pages. | [Marketing App Templates](https://www.taskade.com/apps/marketing) |
+| Websites | Landing pages, portfolios, and small sites you edit in plain words. | [Website Templates](https://www.taskade.com/apps/websites) |
+| Trackers | Time, habit, sprint, and fleet trackers. | [Tracker App Templates](https://www.taskade.com/apps/trackers) |
+| Reports | Analytics dashboards, status reports, and KPI reports. | [Report App Templates](https://www.taskade.com/apps/reports) |
+| Retail | Storefronts, store managers, gift cards, and stock trackers. | [Retail App Templates](https://www.taskade.com/apps/retail) |
+
+More categories: [Support](https://www.taskade.com/apps/support) · [Content](https://www.taskade.com/apps/content) · [Recruiting](https://www.taskade.com/apps/recruiting) · [Chatbots](https://www.taskade.com/apps/chatbots) · [All categories →](https://www.taskade.com/apps/categories)
 
 ### Taskade Genesis Case Studies
 
