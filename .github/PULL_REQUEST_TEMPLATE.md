@@ -22,3 +22,5 @@
 ## Additional Context
 
 <!-- Any additional information that would help reviewers -->
+
+Optional: if this list helps you, please [star the repo](https://github.com/taskade/awesome-vibe-coding) so more builders can find it.
