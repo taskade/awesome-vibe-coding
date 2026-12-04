@@ -1127,6 +1127,7 @@ High-signal Hacker News threads where practitioners share real-world vibe coding
 | [Vibe Coding vs No-Code vs Low-Code](https://www.taskade.com/blog/vibe-coding-vs-no-code-vs-low-code) | Taskade | The key differences and when to use each approach. |
 | [Will Vibe Coding Kill SaaS?](https://www.taskade.com/blog/will-vibe-coding-kill-saas) | Taskade | Analysis of vibe coding's impact on the software industry. |
 | [What is Agentic Engineering?](https://www.taskade.com/blog/what-is-agentic-engineering) | Taskade | The emerging discipline of engineering with autonomous agents. |
+| [Where the Tokens Actually Go](https://mm7382.github.io/pec-ai-agent-training/journal-where-the-tokens-go.html) | Michael Agent Lab | Measures an 82k-token Claude Code session: messages re-read every turn cost more than tool definitions, and rework cost more than either. |
 
 ### Tutorials
 
