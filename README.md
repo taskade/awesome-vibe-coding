@@ -474,6 +474,7 @@ Run many coding agents in parallel and keep them coordinated.
 | [Muxflow](https://github.com/gal064/muxflow) | Free | Agents on remote hosts | Open-source (MIT) desktop app for macOS and Linux that runs Claude Code, Codex and pi in tmux sessions on local or SSH hosts, with notifications on desktop and Android when an agent finishes or needs input, voice replies, and screenshot paste into remote sessions. |
 | [Althar](https://github.com/AltharIDE/althar) | Open source | Coordinating coding agents | Desktop ADE that assigns requests to coding agents and routes their changes to another model for review. |
 | [OmegaStar](https://github.com/itsfutsy/OmegaStar) | Free | Claude Code users | Turns the Claude Code you already use, with its browser, models and logins, into a team of AI employees with scoped objectives, who learn by talking and keep each lesson as a skill. |
+| [Molt Code](https://moltcode.com/) | Free tier | Teams handing work to agents on their own computers | Desktop app for macOS and Linux where teammates tag Claude Code, Codex, OpenCode and other agent CLIs in shared threads, and each run happens on a signed-in member's computer with its checkout and logins, then replies in the thread with what it changed. |
 
 ---
 
