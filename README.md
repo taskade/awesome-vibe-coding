@@ -712,6 +712,7 @@ Self-host and customize your vibe coding stack.
 | [LM Studio](https://lmstudio.ai/) | Electron | Local GUI | Desktop interface for running local models. |
 | [Vicoa](https://vicoa.ai) | Python | Agentic IDE | Self-hostable AI orchestrator for running Claude Code, Codex, OpenCode, Gemini, Cursor, Copilot, Kimi, and Hermes from desktop, web, or mobile, with real-time sync, parallel git worktrees, and push notifications. [Source](https://github.com/vicoa-ai/vicoa) |
 | [Kapitsa](https://github.com/nace-ai/kapitsa) | C++ | Local models on Apple silicon | Native inference engine for Macs with OpenAI- and Anthropic-compatible APIs that starts Claude Code, Codex, OpenCode or Pi on a local model in one command. |
+| [AI Usage Menu](https://aiusagemenu.com) | Swift | Watching plan limits | Free, MIT-licensed Mac menu bar and Dock app that shows Claude Code, Codex and Antigravity session and weekly limits with their reset times, so you know how much room is left before a long run. [Source](https://github.com/navbuildz/ai-usage-menu) |
 
 ---
 
