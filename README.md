@@ -591,6 +591,7 @@ The most popular MCP servers in 2026, ranked by community adoption.
 | [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | Indexes a codebase into a persistent knowledge graph | 158 languages, single binary. 40k+ stars. |
 
 > **See also:** [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) (92K+ ★) for the full community-curated MCP server directory.
+| [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) | Prepaid virtual Visa/Mastercard cards, 150+ country travel eSIMs, ~20,000 gift cards & KYT checks for AI agents | MIT-licensed keyless Docs MCP (`https://imbawallet.com/mcp/docs`) + Ed25519 prepaid Spend MCP (`https://imbawallet.com/mcp/spend`) with zero crypto-withdrawal endpoints. |
 
 ### MCP Design Principles
 
