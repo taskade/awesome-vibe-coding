@@ -67,9 +67,9 @@ Vibe coding means that you describe software in plain English and AI builds it. 
 | Best no-code vibe tool? | [Taskade Genesis](https://www.taskade.com/create) for a live app with data, sign-in, and agents, with code export to GitHub on Pro and up. Bolt or Lovable for a code-first build. |
 | Where do I clone a working app? | [taskade.com/apps](https://www.taskade.com/apps) · [all categories](https://www.taskade.com/apps/categories). |
 | Want a CRM, invoice, or dashboard? | Clone [Client Connect](https://www.taskade.com/app/client-connect-dashboard-avl35iqxc8t7wk3e), [Invoice Generator](https://www.taskade.com/app/invoice-generator-v71ywf2zs5bu9a5m), or [Growth Dashboard](https://www.taskade.com/app/growth-dashboard-h42is85vu180almu). |
-| Taskade Genesis vs Bolt or Lovable? | Code generators export source you host; Genesis ships a living app with the workspace as the database ([compare](https://www.taskade.com/blog/best-ai-app-builders)). |
-| What is Workspace DNA? | Memory, intelligence, and execution in one loop ([how it works](https://www.taskade.com/blog/how-workspace-dna-works)). |
-| Do published Taskade Genesis apps cost credits? | Visitors use published apps for free. Credits pay for building and AI work ([pricing](https://www.taskade.com/pricing)). |
+| Taskade Genesis vs Bolt or Lovable? | Code generators export source that you host. Taskade Genesis ships a live app, and the workspace is the database ([compare](https://www.taskade.com/blog/best-ai-app-builders)). |
+| What is Taskade Genesis? | Taskade Genesis is the AI app builder in Taskade. One prompt builds a live, hosted app. Each app has four parts: projects for data, AI agents that act on the data, automations across 100+ integrations, and an app interface. Taskade EVE builds the app and changes it when you ask ([overview](https://www.taskade.com/learn/genesis/overview)). |
+| Do published Taskade Genesis apps cost credits? | Page visits and form submissions on a published app use no credits. Building and changing an app uses AI credits. An AI agent chat or an AI automation step that a visitor starts uses the credits of the workspace that owns the app ([how credits work](https://www.taskade.com/learn/genesis/model-credits) · [pricing](https://www.taskade.com/pricing)). |
 
 ## Start Here
 
@@ -107,7 +107,7 @@ Some vibe coding tools return code that you deploy and maintain. Others return a
 | Layer | What It Does | Why It Matters |
 |-------|--------------|----------------|
 | **🧠 Memory (Projects & Databases)** | Persistent memory substrates — tasks, docs, files, knowledge | Not just storage. Your app's living foundation that every agent and workflow reads from. |
-| **🤖 Intelligence (AI Agents)** | Minds that read your Memory, reason with context, and act with purpose | Not chatbots. Agents that understand your workspace DNA and execute autonomously 24/7. |
+| **🤖 Intelligence (AI Agents)** | Minds that read your Memory, reason with context, and act with purpose | Not chatbots. Agents that understand your workspace DNA and act on it. |
 | **⚡ Execution (Automations & Workflows)** | Autonomous nervous system — triggers, workflows, 100+ integrations | Not simple triggers. Workflows that fire on agent decisions and write back to Memory. |
 
 ### Why This Matters for Vibe Coding
@@ -130,16 +130,10 @@ Traditional vibe coding tools generate **code** you must deploy and maintain. Wo
 
 **Real-World Taskade Genesis Examples:**
 - [Business in a Box with Taskade Genesis](https://www.taskade.com/blog/business-in-a-box-genesis) — Complete business systems in minutes
-- [Taskade Genesis Analytics, Domains & Security](https://www.taskade.com/blog/genesis-analytics-domains-security) — Enterprise features
+- [Taskade Genesis Analytics, Domains & Security](https://www.taskade.com/blog/genesis-analytics-domains-security) — App analytics (Business and up), custom domains (Pro and up), and access controls
 - [Taskade Genesis Workspace Intelligence](https://www.taskade.com/blog/genesis-workspace-intelligence) — How apps learn from your data
 - [5 Taskade Genesis Apps in 10 Minutes](https://www.taskade.com/blog/5-genesis-apps-10-minutes) — Rapid development showcase
 - [Anatomy of a Taskade Genesis App](https://www.taskade.com/blog/anatomy-of-genesis-app) — How a Taskade Genesis app is structured
-
-### Not Features. Organs.
-
-> *Projects are not documents. Agents are not chatbots. Automations are not triggers.*
->
-> *Most tools give you features. Taskade Genesis gives you a system that remembers, reasons, and moves on its own.*
 
 ### The Taskade Genesis Loop
 
@@ -147,7 +141,7 @@ Every Taskade Genesis app runs a self-reinforcing cycle:
 
 ```
 ┌─────────────────────────────────────────────────────────────────────┐
-│                    THE TASKADE GENESIS LOOP                        │
+│                    THE TASKADE GENESIS LOOP                         │
 │                                                                     │
 │         🧠 MEMORY                                                   │
 │        ╱         ╲                                                  │
@@ -157,10 +151,10 @@ Every Taskade Genesis app runs a self-reinforcing cycle:
 │      ╲             ╱                                                │
 │       ╲  creates  ╱                                                 │
 │        ╲         ╱                                                  │
-│         🧠 MEMORY  ← loop continues                                │
+│         🧠 MEMORY  ← loop continues                                 │
 │                                                                     │
-│  Memory feeds Intelligence → Intelligence triggers Execution →     │
-│  Execution writes back to Memory → system gets smarter over time   │
+│  Memory feeds Intelligence → Intelligence triggers Execution →      │
+│  results write back to Memory, and the next run reads them          │
 └─────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -173,17 +167,17 @@ Example: *"Build a customer feedback portal with AI scoring"*
 | 1 | 🧠 Memory | Creates **Feedback Inbox**, **Sentiment Log**, and **Response Templates** as smart databases |
 | 2 | 🤖 Intelligence | Deploys a **Scoring Agent** — reads every submission, classifies sentiment, assigns priority |
 | 3 | ⚡ Execution | Fires **Slack alert** on negative feedback, **auto-categorizes** by topic, sends **follow-up email** |
-| 4 | 🔄 Loop | Agent results write back to Memory → system learns patterns → responses improve over time |
+| 4 | 🔄 Loop | Agent results write back to Memory, and the next run reads them |
 
 **More examples:**
 
-| Use Case | Build Time | What You Get |
-|----------|-----------|--------------|
-| Restaurant feedback system | ~3 min | Collect reviews, Slack alerts for ratings below 4 stars, auto-respond |
-| Yoga studio booking | ~5 min | Calendar sync, payments, automatic class confirmations |
-| Freelancer CRM | ~5 min | Pipeline tracking, follow-up emails, deal stage automations |
-| Inventory tracker | ~7 min | Stock levels, auto-email suppliers when products run low |
-| [Business-in-a-Box](https://www.taskade.com/blog/business-in-a-box-genesis) | ~15 min | CRM + Finance + Support + Content + Client Portal — all connected |
+| Use Case | What You Get |
+|----------|--------------|
+| Restaurant feedback system | Collect reviews, Slack alerts for ratings below 4 stars, auto-respond |
+| Yoga studio booking | Calendar sync, payments, automatic class confirmations |
+| Freelancer CRM | Pipeline tracking, follow-up emails, deal stage automations |
+| Inventory tracker | Stock levels, auto-email suppliers when products run low |
+| [Business-in-a-Box](https://www.taskade.com/blog/business-in-a-box-genesis) | CRM + Finance + Support + Content + Client Portal — all connected |
 
 ### Build These Without Code
 
@@ -197,9 +191,9 @@ Describe what you need in plain English and **Taskade Genesis** ships a working 
 | **Build an internal tool** | [Team Capacity Planner →](https://www.taskade.com/app/team-capacity-planner-qttq6maivthotsm4) | A who's-doing-what database your whole team updates together in real time |
 | **Stand up a dashboard** | [Growth Dashboard →](https://www.taskade.com/app/growth-dashboard-h42is85vu180almu) | Live metrics shown as charts, lists, and boards over one shared database |
 | **Send invoices and chase payment** | [Invoice Tracker →](https://www.taskade.com/app/invoice-tracker-rsltpd5cegha5ulc) | Hours, rates, and earnings tracked — with automatic payment follow-ups |
-| **Run a support desk** | [Support Agent →](https://www.taskade.com/app/support-agent-et6hqn2e00ayy26n) | 24/7 AI triage trained on your docs that routes tickets and flags what needs a human |
+| **Run a support desk** | [Support Agent →](https://www.taskade.com/app/support-agent-et6hqn2e00ayy26n) | AI triage trained on your docs that routes tickets and flags what needs a human |
 
-Every one is a **living system, not a static page** — the workspace is the database, agents read and act on it, and automations run on their own. Visitors use published Taskade Genesis apps for free, and credits pay for building and AI work. [Browse Taskade App Factory →](https://www.taskade.com/apps)
+Every one is a **living system, not a static page** — the workspace is the database, agents read and act on it, and automations run on their own. Page visits on a published Taskade Genesis app use no credits. AI work that a visitor starts uses the credits of the workspace that owns the app. [Browse Taskade App Factory →](https://www.taskade.com/apps)
 
 ### A Page, or a Living System?
 
@@ -214,8 +208,6 @@ What ships when you press deploy? [Learn more →](https://www.taskade.com/blog/
 | **Automation** | Webhooks, scripts, or an external automation tool | Native event-driven workflows with 100+ integrations |
 | **Lifecycle** | Generate, then export and maintain | Generate, run, publish — one loop. Apps evolve with your data. |
 
-> **Published Taskade Genesis apps are free for visitors.** Build once, run forever. Credits pay for building and AI work. [Pricing →](https://www.taskade.com/pricing)
-
 ### Taskade Genesis Capabilities at a Glance
 
 ```
@@ -225,7 +217,7 @@ What ships when you press deploy? [Learn more →](https://www.taskade.com/blog/
 │  Smart databases│  Custom AI agents   │  Event triggers             │
 │  Media library  │  Frontier AI models │  100+ integrations          │
 │  File uploads   │  AI Teams           │  Stripe payments            │
-│  CSV/Excel      │  Continuous learning│  Slack, Gmail, HubSpot      │
+│  CSV/Excel      │  Persistent memory  │  Slack, Gmail, HubSpot      │
 │  Version history│  Built-in tools     │  Scheduled workflows        │
 │  Knowledge base │  Custom commands    │  Conditional logic          │
 ├─────────────────┴─────────────────────┴─────────────────────────────┤
@@ -233,6 +225,8 @@ What ships when you press deploy? [Learn more →](https://www.taskade.com/blog/
 │  🖼️ AI image gen     · 🔒 Password protect · 🔄 Clone App Kits      │
 └─────────────────────────────────────────────────────────────────────┘
 ```
+
+Custom domains and password protection need Pro and up. App analytics needs Business and up. Stripe and other premium integrations need a paid plan.
 
 ---
 
@@ -247,14 +241,14 @@ The fastest way to pick: do you want **code you own and deploy yourself**, or a 
 
 | Builder | Code export | Backend included | Auth built-in | Pricing model | Cost to run a published app | Best for |
 |---------|:-----------:|:----------------:|:-------------:|---------------|------------------------------|----------|
-| 🔥 **[Taskade Genesis](https://www.taskade.com/create)** | ✅ Yes — Pro and up (GitHub, `.tsk` file) | ✅ Yes — workspace *is* the database | ✅ Yes — no-code sign-in | Free tier + credits | 🟢 **Free for visitors** — credits pay for AI work | Non-technical teams who want a living app + database + login in one place |
+| 🔥 **[Taskade Genesis](https://www.taskade.com/create)** | ✅ Yes — Pro and up (GitHub, `.tsk` file) | ✅ Yes — workspace *is* the database | ✅ Yes — no-code sign-in | Free plan + paid plans with monthly AI credits | No credits for page visits and forms. AI work that a visitor starts uses the owner's credits. | Non-technical teams who want a living app + database + login in one place |
 | [Bolt](https://bolt.new) | ✅ Yes | ⚠️ Partial — bring your own Supabase | ⚠️ Partial — via Supabase | Free tier + per-token | Metered (Supabase backend) | Fast full-stack MVPs you can export and self-host |
 | [Lovable](https://lovable.dev) | ✅ Yes | ⚠️ Partial — bring your own Supabase | ⚠️ Partial — via Supabase | Free tier + per-credit | Metered (Supabase backend) | Polished React apps you own, chat-built backend |
 | [Replit](https://replit.com) | ✅ Yes | ✅ Yes — native Postgres | ✅ Yes — Replit Auth | Free tier + per-seat + usage | Metered (deployment compute) | A full IDE with native DB + hosting in one place |
 | [v0](https://v0.app) | ✅ Yes | ⚠️ Partial — external | ⚠️ Partial — external | Free tier + per-token | Metered (Vercel hosting) | Frontend-first React/Next.js + shadcn UI |
 | [Base44](https://base44.com) | ⚠️ Partial — frontend, one-way | ✅ Yes — native | ✅ Yes | Free tier + per-credit | Metered (integration credits) | All-in-one no-code with native DB + auth |
 
-> **The honest tradeoff:** **Taskade Genesis** ships the app live, with database, sign-in, and AI agents already connected, and **visitors use published apps for free** (credits pay for building and AI work). On Pro and up, you can also read the app code in the Code tab, export it to GitHub, or download it as a `.tsk` file. Code generators (Bolt, Lovable, v0) start from **source you own** and take it to the stack and the host that you pick. [Compare builders →](https://www.taskade.com/blog/best-ai-app-builders)
+> **The honest tradeoff:** **Taskade Genesis** ships the app live, with database, sign-in, and AI agents already connected. Page visits on a published app use no credits, and AI work that a visitor starts uses the owner's credits. On Pro and up, you can also read the app code in the Code tab, export it to GitHub, or download it as a `.tsk` file. Code generators (Bolt, Lovable, v0) start from **source you own** and take it to the stack and the host that you pick. [Compare builders →](https://www.taskade.com/blog/best-ai-app-builders)
 
 **Quick router:** No-code living app, code export on Pro and up → **Taskade Genesis** · Code-first build → Bolt / Lovable / v0 · IDE refactoring → [Cursor / Windsurf](#ai-code-editors) · Terminal-first → [Claude Code / Aider](#cli--terminal-tools) · Website in 30s → [AI Website Builders](#ai-website-builders)
 
@@ -266,7 +260,7 @@ Build apps without writing or managing code. Your prompts become live applicatio
 
 | Tool | Pricing | Best For | Why It's Awesome |
 |------|---------|----------|------------------|
-| 🔥 [Taskade Genesis](https://www.taskade.com/create) | Free tier | Teams, business apps | **Workspace DNA architecture.** One prompt = one living system with Memory (databases), Intelligence (AI agents), and Execution (workflows). 100+ integrations including Stripe payments. Build on mobile. Clone App Kits from Taskade App Factory. Custom domains with SSL and code export to GitHub on Pro and up. Coding agents send app requests to Taskade EVE through the hosted [Taskade MCP](https://github.com/taskade/mcp) server (every paid plan) with [Taskade Skills](https://github.com/taskade/skills). [Full Review →](https://www.taskade.com/blog/introducing-taskade-genesis) |
+| 🔥 [Taskade Genesis](https://www.taskade.com/create) | Free tier | Client portals, CRMs, internal tools | Taskade Genesis is an AI app builder. One prompt builds a live, hosted app with projects for data, AI agents, automations, and an app interface. Taskade EVE changes the app when you ask. Client sign-in works on every plan. Custom domains and code export to GitHub need Pro and up. Clone App Kits from Taskade App Factory. Coding agents send app requests to Taskade EVE through the hosted [Taskade MCP](https://github.com/taskade/mcp) server (paid plans) with [Taskade Skills](https://github.com/taskade/skills). [Capabilities and plans →](https://www.taskade.com/learn/genesis/overview) |
 | [Glide](https://www.glideapps.com/) | Free tier | Mobile apps | Turn spreadsheets into polished mobile apps. Great for internal tools. [Compare to Taskade Genesis →](https://www.taskade.com/blog/taskade-genesis-vs-glide) |
 | [Softr](https://www.softr.io/) | Free tier | Client portals | Build apps from Airtable or Google Sheets. Strong on permissions. [Compare to Taskade Genesis →](https://www.taskade.com/blog/taskade-genesis-vs-softr) |
 | [Adalo](https://www.adalo.com/) | Free tier | Native mobile | Drag-and-drop with AI assistance. Publishes to app stores. |
@@ -282,7 +276,7 @@ Build an AI agent or chatbot trained on your own PDFs, docs, and website — no 
 
 | Tool | Pricing | Best For | Why It's Awesome |
 |------|---------|----------|------------------|
-| 🔥 [Taskade Genesis](https://www.taskade.com/ai/agents) | Free tier | Business teams | Agents trained on your projects, PDFs, docs, and the web. Frontier AI models, 100+ integrations, and AI Teams — all no-code. |
+| 🔥 [Taskade AI Agents](https://www.taskade.com/ai/agents) | Free tier | Business teams | Taskade AI Agents is a no-code AI agent builder. Agents answer from your projects and files, search the web, and act through built-in tools and your automations. You can publish an agent on a public link or embed it on a website. Web sources and premium integrations need a paid plan. AI Teams (Pro and up) put several agents in one chat. |
 | [MindStudio](https://www.mindstudio.ai) | Free tier | Visual builders | Ship agents that scrape URLs and query your documents across 200+ models in minutes, no developer required. |
 | [Chipp](https://chipp.ai) | Free tier | Small business | Upload docs, connect your site, add FAQs — your agent learns your business in about five minutes. |
 | [CustomGPT.ai](https://customgpt.ai) | Trial + paid | Accuracy-critical | Point it at your website, PDFs, and videos for an anti-hallucination chatbot trained only on your content. |
@@ -295,20 +289,6 @@ Build an AI agent or chatbot trained on your own PDFs, docs, and website — no 
 ### Code-Generating
 
 Generate code you can own, modify, and deploy anywhere.
-
-**Why Choose Taskade Genesis Over Traditional Code Generators?**
-
-| Feature | Code Generators (Bolt, Lovable, etc.) | Taskade Genesis |
-|---------|---------------------------------------|-----------------|
-| **Output** | Source code that you own, host, and export | Living systems, instantly deployed |
-| **Memory** | You connect and manage a database | Workspace *is* the database — persistent memory layer |
-| **Intelligence** | You add AI features to the code | AI agents built-in — read Memory, reason, act 24/7 |
-| **Execution** | You integrate tools in code | 100+ integrations — workflows fire on agent decisions |
-| **Lifecycle** | Edit the code, then publish again | Apps evolve as workspace changes — one living system |
-| **Collaboration** | Varies by tool | Real-time editing, chat, video built-in |
-| **Best For** | Developers who want code control | Teams who want working apps now |
-
-[Compare Taskade Genesis to other builders →](https://www.taskade.com/blog/best-ai-app-builders) | [Try Taskade Genesis free →](https://www.taskade.com/create)
 
 | Tool | Pricing | Best For | Why It's Awesome |
 |------|---------|----------|------------------|
@@ -345,8 +325,6 @@ Generate code you can own, modify, and deploy anywhere.
 ## AI Code Editors
 
 IDEs and editors with deep AI integration for assisted development. [Compare AI coding tools →](https://www.taskade.com/blog/best-vibe-coding-tools) · [Claude Code vs Cursor vs Taskade →](https://www.taskade.com/blog/claude-code-vs-cursor-vs-taskade)
-
-> **Not a developer? Skip the IDE.** The editors below are built for engineers. If you'd rather describe an outcome and get a finished, running app — no IDE, no terminal, no git — start with [Taskade Genesis](https://www.taskade.com/create) instead. [Why non-developers pick Taskade Genesis over Cursor →](https://www.taskade.com/blog/best-cursor-alternatives)
 
 ### Full IDEs
 
@@ -491,7 +469,7 @@ AI that doesn't just assist — it works independently on complex tasks. [Creati
 
 | Tool | Pricing | Best For | Why It's Awesome |
 |------|---------|----------|------------------|
-| 🔥 [Taskade AI Agents](https://www.taskade.com/ai/agents) | Free tier | Business workflows | Persistent agents that learn continuously from your workspace DNA. Choose from frontier AI models. Create AI Teams for multi-agent collaboration. Built-in tools, custom commands, skills, and sharing with password protection. [How to Build →](https://www.taskade.com/blog/how-to-build-ai-agents) |
+| 🔥 [Taskade AI Agents](https://www.taskade.com/ai/agents) | Free tier | Business workflows | Agents with persistent memory that answer from your workspace data. They use frontier AI models from top AI labs, and paid plans add more models. AI Teams (Pro and up) put several agents on one task. Built-in tools, custom commands, and skills. A password on a shared agent needs Pro and up. [How to Build →](https://www.taskade.com/blog/how-to-build-ai-agents) |
 | [Devin](https://devin.ai/) | Usage-based | Full autonomy | Autonomous AI software engineer. Plans, codes, debugs, and deploys. Now generally available with usage-based pricing. [Alternatives →](https://www.taskade.com/blog/devin-ai-alternatives) |
 | 🔥 [OpenClaw](https://github.com/openclaw/openclaw) | Free | Personal AI agent | Self-hosted, model-agnostic personal agent you drive from iMessage, WhatsApp, or Slack. MIT. The most-starred repository on GitHub (387k+). |
 | [OpenHands](https://github.com/OpenHands/OpenHands) | Free | Open source Devin | Open-source autonomous coding agent (85k+ stars). Run locally or in cloud. |
@@ -592,7 +570,7 @@ Connect apps and automate workflows with AI. [Advanced automation workflows →]
 
 | Tool | Pricing | Best For | Why It's Awesome |
 |------|---------|----------|------------------|
-| [Taskade Automations](https://www.taskade.com/ai/automations) | Free tier | Workspace workflows | Triggers from apps such as Slack, Gmail, GitHub, Calendly, Stripe, HubSpot, RSS, and Discord, and actions across 100+ integrations, including AI steps (Ask Agent, Run Agent Command). Multi-step workflows with conditional logic, scheduling, and variables. [Learn more →](https://www.taskade.com/blog/autonomous-agent-actions-generate-automations) |
+| [Taskade Automations](https://www.taskade.com/ai/automations) | Free tier | Workspace workflows | Taskade Automations is an AI workflow automation tool. A flow starts on a schedule, a form, a webhook (Pro and up), or an event in Slack, Gmail, Stripe, or HubSpot. Steps branch, loop, wait for approval, call AI agents, and act across 100+ integrations. Automations run on every plan, with 10 runs per billing period on Free. Premium integrations need a paid plan. [Learn more →](https://www.taskade.com/blog/autonomous-agent-actions-generate-automations) |
 | [Zapier AI](https://zapier.com/) | Free tier | App connections | Natural language automation. 6,000+ integrations. |
 | [Make (Integromat)](https://www.make.com/) | Free tier | Complex flows | Visual automation with AI scenario builder. |
 | [n8n](https://n8n.io/) | Free | Self-hosted | Open-source automation with AI nodes. |
@@ -615,7 +593,7 @@ The [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) is an open 
 | [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk) | SDK | 24k+ stars. Build MCP servers and clients in Python. |
 | [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk) | SDK | 13k+ stars. Build MCP servers and clients in TypeScript. |
 | [MCP Inspector](https://github.com/modelcontextprotocol/inspector) | Tool | Visual testing tool for MCP servers. Debug your integrations. |
-| [Taskade MCP](https://github.com/taskade/mcp) | Tooling | Official open-source server (`npx -y @taskade/mcp-server`) plus the hosted server at `https://www.taskade.com/mcp` (OAuth), part of every paid plan. The hosted server connects Claude, Cursor, and other agents to a Taskade workspace, where they edit projects and agents, create automations, copy App Kits, and send app requests to Taskade EVE. Pair it with [Taskade Skills](https://github.com/taskade/skills). |
+| [Taskade MCP](https://github.com/taskade/mcp) | Tooling | Official open-source MCP server. The hosted server at `https://www.taskade.com/mcp` signs you in with OAuth. The local package (`npx -y @taskade/mcp-server`) forwards to the hosted server. Both need a paid plan. The `--legacy` flag serves the version 0.2 tools on any plan. The hosted server connects Claude, Cursor, and other agents to a Taskade workspace. There, they edit projects and agents, create automations, copy App Kits, and send app requests to Taskade EVE. Pair it with [Taskade Skills](https://github.com/taskade/skills). |
 | [Connect Claude & Cursor via MCP](https://www.taskade.com/blog/connect-claude-cursor-mcp) | Guide | Point Claude Desktop or Cursor at the hosted Taskade MCP server and edit a live Taskade Genesis app. |
 | [FastMCP](https://github.com/PrefectHQ/fastmcp) | Framework | The fastest way to build MCP servers. Pythonic API that makes agent-friendly tools easy. From the creator of Prefect. |
 
@@ -878,8 +856,6 @@ The evolution beyond prompt engineering — designing the information architectu
 | **Context Budgeting** | Allocate context window strategically: 40% task, 30% codebase, 20% examples, 10% constraints. Measure what gets cut. | Practitioner consensus |
 | **Knowledge Graphs as Context** | Feed structured relationships (not just documents) to agents. DISCOVERIES.md, architecture diagrams, dependency maps. | [HN Mega-Thread](https://news.ycombinator.com/item?id=46352875) |
 
-> **Taskade Genesis shortcut:** Workspace DNA *is* context engineering — your projects, agents, and workflows form a persistent knowledge graph that every app reads from automatically.
-
 ### Spec-Driven Development
 
 Write specifications first, then let agents implement. Rigor migrates from code review to specs and tests.
@@ -901,20 +877,16 @@ Build backend           →       AI generates
 Write frontend          →       One prompt
 Test manually           →       AI suggests tests
 Deploy setup            →       Instant URL
-───────────────────────         ────────────
-Time: 2-4 weeks                 Time: 30 mins
 ```
 
-| Phase | Taskade Genesis | Traditional Vibe Coding | Time |
-|-------|-----------------|------------------------|------|
-| **0. Planning** | Write PRD in Taskade project | Create PRD document | 5-10 min |
-| **1. Wireframe** | Describe UI in prompt | Use Figma/Miro | 10-30 min |
-| **2. Data Model** | AI auto-creates workspace structure | Define schemas manually | 5-15 min |
-| **3. Generation** | One prompt = live app | Iterate with AI coding tool | 2-10 min vs 30-120 min |
-| **4. Deploy** | Instant URL | Configure hosting | 0 min vs 15-60 min |
-| **5. Iterate** | Update workspace, app evolves | Redeploy manually | Continuous |
-
-**Total Time:** ~30 minutes (Taskade Genesis) vs 2-4 hours (Traditional)
+| Phase | Taskade Genesis | Traditional Vibe Coding |
+|-------|-----------------|------------------------|
+| **0. Planning** | Write PRD in Taskade project | Create PRD document |
+| **1. Wireframe** | Describe UI in prompt | Use Figma/Miro |
+| **2. Data Model** | AI auto-creates workspace structure | Define schemas manually |
+| **3. Generation** | One prompt = live app | Iterate with AI coding tool |
+| **4. Deploy** | Instant URL | Configure hosting |
+| **5. Iterate** | Update workspace, app evolves | Redeploy manually |
 
 ### 8 Best Practices for Production Vibe Coding
 
@@ -937,13 +909,13 @@ How builders are monetizing vibe-coded apps in 2026.
 
 | Revenue Model | How It Works | Taskade Genesis Fit |
 |---------------|-------------|-------------|
-| **Micro-SaaS** | Build niche tools (invoice generators, booking systems) and charge monthly | One prompt = deployed SaaS with Stripe payments built in |
-| **Agency / Freelance** | Build client apps 10x faster, charge the same | Clone App Kits from Taskade App Factory, customize per client, deploy on custom domains |
-| **Templates & App Kits** | Sell pre-built app templates on marketplaces | Publish an App Kit to Taskade App Factory, earn from clones and customization |
-| **Internal Tools** | Replace expensive enterprise software with custom-built alternatives | Workspace DNA means apps connect to existing data instantly |
-| **AI Agent Services** | Deploy trained agents as standalone products | Train on client data, share with password protection, embed anywhere |
+| **Micro-SaaS** | Build niche tools (invoice generators, booking systems) and charge monthly | One prompt builds the app. Connect Stripe to take payments (a premium integration on paid plans). |
+| **Agency / Freelance** | Build client apps with AI tools and charge for each project | Clone App Kits from Taskade App Factory, customize per client, deploy on a custom domain (Pro and up) |
+| **Templates & App Kits** | Sell pre-built app templates on marketplaces | Publish an App Kit to Taskade App Factory, set **Let others clone** to **Paid**, and enter a price |
+| **Internal Tools** | Replace expensive enterprise software with custom-built alternatives | Workspace DNA means apps connect to the data already in your workspace |
+| **AI Agent Services** | Deploy trained agents as standalone products | Train on client data. A password on the shared agent needs Pro and up. Embed the agent on a website. |
 
-> **Getting started:** [Build your first app](https://www.taskade.com/create) → Clone an [App Kit from Taskade App Factory](https://www.taskade.com/apps) → Customize → Deploy on your domain → Accept payments via Stripe.
+> **Getting started:** [Build your first app](https://www.taskade.com/create) → Clone an [App Kit from Taskade App Factory](https://www.taskade.com/apps) → Customize → Deploy on your own domain (Pro and up) → Accept payments through Stripe (paid plans).
 
 ---
 
@@ -1070,7 +1042,6 @@ The evolution from code assistance to autonomous agents represents a fundamental
 1. **Code Completion** (Copilot) — Suggests next lines
 2. **Code Generation** (ChatGPT) — Writes functions from descriptions
 3. **Agentic Coding** (Cursor, Devin) — Plans, implements, and iterates
-4. **Living Systems** (Taskade Genesis) — Memory + Intelligence + Execution in one organism
 
 **Learn more:**
 - [Agentic AI Systems](https://www.taskade.com/blog/agentic-ai-systems) — How autonomous coding workflows operate
@@ -1095,8 +1066,6 @@ A new category of engineering work is emerging between the inner loop (writing c
 ```
 
 **Middle loop skills:** Decomposing tasks into agent-sized units, evaluating agent output quality, maintaining architectural coherence across parallel agents, and knowing when to intervene vs. let agents iterate.
-
-> **Taskade Genesis shortcut:** Taskade Genesis handles the middle loop for you — Memory, Intelligence, and Execution are pre-wired. Describe your app, and the system orchestrates the rest.
 
 ---
 
@@ -1128,7 +1097,7 @@ High-signal Hacker News threads where practitioners share real-world vibe coding
 
 | Article | Author | Why It's Awesome |
 |---------|--------|------------------|
-| [What is Vibe Coding?](https://www.taskade.com/blog/what-is-vibe-coding) | Taskade | **The definitive guide.** Workflow, best practices, examples. |
+| [What is Vibe Coding?](https://www.taskade.com/blog/what-is-vibe-coding) | Taskade | Workflow, best practices, and examples. |
 | [Vibe Coding Tools 2026](https://www.taskade.com/blog/best-vibe-coding-tools) | Taskade | Seven platforms compared, with live cloneable Taskade Genesis apps. |
 | [Free AI App Builders](https://www.taskade.com/blog/free-ai-app-builders) | Taskade | Compares what the free plan of each AI app builder lets you publish. |
 | [The Origin of Living Software](https://www.taskade.com/blog/origin-of-living-software) | Taskade | How living software replaces static apps. |
@@ -1455,22 +1424,21 @@ Key terms in the vibe coding ecosystem.
 | Term | Definition |
 |------|------------|
 | **Vibe Coding** | Building software by describing what you want in natural language, letting AI handle implementation. Coined by [Andrej Karpathy](https://twitter.com/karpathy/status/1886192184808149383). |
-| **Living Systems** | Applications that evolve with your data, learn from patterns, and act autonomously — Memory, Intelligence, and Execution wired as one organism. |
-| **Workspace DNA** | Architecture where your workspace (projects, databases, automations) becomes the backend for AI-generated apps. [Learn more →](https://www.taskade.com/blog/how-workspace-dna-works) |
+| **Living Systems** | Applications that evolve with your data. Results write back to Memory, and the next run reads them. Memory, Intelligence, and Execution are wired as one system. |
+| **Workspace DNA** | The model behind every Taskade Genesis app. Projects are the Memory, AI agents are the Intelligence, and automations are the Execution. The workspace is the backend of the app. [Learn more →](https://www.taskade.com/blog/how-workspace-dna-works) |
 | **Prompt-to-App** | The workflow of generating a complete application from a single natural language prompt. |
-| **Prompt-to-System** | The next evolution beyond prompt-to-app: one prompt creates a complete system with backend, agents, and workflows — not just a UI. Pioneered by [Taskade Genesis](https://www.taskade.com/create). |
+| **Prompt-to-System** | The next evolution beyond prompt-to-app: one prompt creates a complete system with backend, agents, and workflows — not just a UI. Used by [Taskade Genesis](https://www.taskade.com/create). |
 | **AI Agents** | Autonomous AI systems that can understand context, make decisions, and execute tasks without human intervention. [Learn more →](https://www.taskade.com/blog/what-are-ai-agents) |
 
 ### Taskade Genesis Terms
 
 | Term | Definition |
 |------|------------|
-| **Taskade Genesis** | Taskade's AI app builder that creates living systems from natural language. One prompt generates a complete app with Memory, Intelligence, and Execution layers pre-wired. [Try it →](https://www.taskade.com/create) |
-| **The Taskade Genesis Loop** | The self-reinforcing cycle at the heart of every Taskade Genesis app: Memory feeds Intelligence → Intelligence triggers Execution → Execution writes back to Memory → system gets smarter over time. |
-| **Not Features. Organs.** | The Taskade Genesis design philosophy: projects are not documents (they're Memory), agents are not chatbots (they're Intelligence), automations are not triggers (they're Execution). Each is an organ in a living system. |
+| **Taskade Genesis** | The AI app builder from Taskade. It turns one prompt into a live, hosted app with its own data, AI agents, and automations. [Try it →](https://www.taskade.com/create) |
+| **The Taskade Genesis Loop** | The self-reinforcing cycle at the heart of every Taskade Genesis app: Memory feeds Intelligence → Intelligence triggers Execution → results write back to Memory, and the next run reads them. |
 | **Business-in-a-Box** | A complete business system built from a single Taskade Genesis prompt: CRM + Finance + Support + Content + Client Portal, all interconnected through Workspace DNA. [Learn more →](https://www.taskade.com/blog/business-in-a-box-genesis) |
 | **Taskade EVE** | The AI builder and meta-agent inside Taskade. It builds Taskade Genesis apps, creates projects and agents, connects automations, and manages the workspace from one chat. |
-| **Clone and Customize** | The Taskade Genesis workflow: browse Taskade App Factory, clone an App Kit with one click, and customize it for your use case. Every clone inherits the original's Workspace DNA. [Browse apps →](https://www.taskade.com/apps) |
+| **Clone and Customize** | The Taskade Genesis workflow: browse Taskade App Factory, clone an App Kit with one click, and customize it for your use case. Each clone copies the app, projects, agents, and automations. Connected accounts and secrets are not copied. [Browse apps →](https://www.taskade.com/apps) |
 
 ### Development Terms
 
@@ -1505,7 +1473,7 @@ Key terms in the vibe coding ecosystem.
 | **Steering Files** | Configuration files (like .cursorrules or AGENTS.md) that guide AI behavior in a project. |
 | **Workspace Backend** | Using a collaborative workspace as the database and API layer for applications. |
 | **The Middle Loop** | The new category of engineering work between writing code (inner loop) and shipping to users (outer loop): delegating to agents, evaluating output, and maintaining coherence. |
-| **Token Trap** | Pricing model where AI tools charge per token/credit, making costs unpredictable. Contrast with flat-rate pricing where published apps are free for visitors. |
+| **Token Trap** | A pricing model where each AI step costs tokens or credits, so the monthly cost is hard to predict. |
 | **llms.txt** | An emerging standard for making websites AI-friendly by providing structured context at a known URL path. [Spec →](https://llmstxt.org/) |
 
 ### Security & Cost Terms
@@ -1514,7 +1482,7 @@ The vocabulary every non-technical builder should know before shipping an AI-gen
 
 | Term | Definition |
 |------|------------|
-| **Token Burn (Credit Burn)** | The ongoing consumption of paid tokens or credits each time an AI tool generates, edits, or runs your app, which makes monthly costs hard to predict. Contrast with published Taskade Genesis apps, which are free for visitors to use. |
+| **Token Burn (Credit Burn)** | The ongoing consumption of paid tokens or credits each time an AI tool generates, edits, or runs your app, which makes monthly costs hard to predict. Page visits on a published Taskade Genesis app use no credits. AI work that a visitor starts uses the credits of the app owner. |
 | **IDOR (Insecure Direct Object Reference)** | A flaw where an app trusts a user-supplied ID (like `?id=123`) to fetch a record without checking the user is allowed to see it — so changing the number exposes other people's data. A common gap in AI-generated apps that skip authorization checks. |
 | **RLS (Row-Level Security)** | A database feature (notably in Postgres and Supabase) that enforces which rows each user can read or write at the data layer, so access rules hold even if the app's own code has a bug. The safety net every AI-built app should enable. |
 | **Placeholder Auth** | Login or permission code an AI scaffolds as a stub or hard-coded shortcut to make a demo work — it looks like real security but verifies nothing, and must be replaced before shipping. |
