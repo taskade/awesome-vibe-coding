@@ -1,3 +1,4 @@
 CLAUDE.md
 .claude/
 .DS_Store
+.playwright-cli/
