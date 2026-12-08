@@ -268,6 +268,7 @@ Build apps without writing or managing code. Your prompts become live applicatio
 | [Flangapp AI](https://flangapp.com) | One-time licence | Agencies reselling apps | Self-hosted platform where clients turn their websites into native iOS and Android apps by describing what they want, with full source code and white-label branding. |
 | [Wishbar](https://wishbar.app) | Trial + one-time licence | Mac menu bar widgets | Type what you want in plain English or your own language, and your own AI (ChatGPT through Codex, or Claude) builds it as a live widget in your Mac menu bar. |
 | [PlayDrop](https://www.playdrop.ai) | Free tier | Browser game creators | Make a browser game by describing it, or publish one your AI app made, and share it with a link. |
+| [Buildaloo](https://buildaloo.com) | Paid, $14.99/month (free to set up) | Kids 5-12 and their parents | Kids describe a game out loud and get a playable browser game to share by link, with a parent account, no ads and no chat with strangers. |
 
 ### No-Code AI Agent Builders
 
@@ -317,6 +318,7 @@ Generate code you can own, modify, and deploy anywhere.
 | [Layerwise](https://layerwise.app) | Free tier | Full-stack web apps | Desktop AI app builder with local source files, live previews, a built-in database, authentication, and publishing. |
 | [Massvai](https://massvai.com) | Free tier | Next.js developers | Prompt-to-app builder that generates an exportable Next.js, TypeScript and Supabase codebase with live preview, GitHub sync and one-click Vercel deploy. |
 | [Smallwright](https://github.com/Mouhand-Kaddo/smallwright) | Free | Native Android apps | Describe an app in a chat and the phone writes, compiles, signs and installs a native Java/XML Android app, using a model paid for with your own key. |
+| [NoCoder](https://nocoder.codes) | Free tier | Non-technical founders | Builds full-stack web apps from a description, then checks the real build result and a request to the running app before it reports done. |
 
 ---
 
@@ -423,6 +425,8 @@ Tools for specific coding workflows.
 | [claude-bulkhead](https://github.com/dooly6276/claude-bulkhead) | Free | Running several agent sessions on one machine | PreToolUse hooks that block destructive agent commands such as rm -rf on an empty variable, pkill of other sessions, and git add -A of another session's edits, and tell the agent the safe command instead. |
 | [Ponder](https://github.com/Quinnod345/ponder) | Free | Multi-pass code review | CLI state machine and append-only ledger for Claude Code, Codex, Cursor, and Gemini CLI that runs four-perspective deliberation and blocks stop until every declared unit is graded. |
 | [BrewPage](https://brewpage.app) | Free | Publishing from coding agents | Remote MCP server, Claude Code plugin and one-call HTTP API that turn an agent's HTML, Markdown or files into a temporary public HTTPS link, with no signup or API key. |
+| [UI Verify](https://uiverify.ai) | Free tier | Agents that edit UI | Visual testing for coding agents that shows Claude Code, Cursor or Codex a before and after of every screen its change touched, from your Storybook, Playwright or Vitest tests. |
+| [claim-check](https://github.com/Balance0014/claude-code-claim-check) | Free | Verifying agent claims | Claude Code Stop hook that checks the agent's closing claims against the commands that ran in the session and sends the agent back to run the check when the proof is missing. |
 
 ---
 
@@ -452,6 +456,8 @@ Run many coding agents in parallel and keep them coordinated.
 | [Muxflow](https://github.com/gal064/muxflow) | Free | Agents on remote hosts | Open-source (MIT) desktop app for macOS and Linux that runs Claude Code, Codex and pi in tmux sessions on local or SSH hosts, with notifications on desktop and Android when an agent finishes or needs input, voice replies, and screenshot paste into remote sessions. |
 | [Althar](https://github.com/AltharIDE/althar) | Open source | Coordinating coding agents | Desktop ADE that assigns requests to coding agents and routes their changes to another model for review. |
 | [OmegaStar](https://github.com/itsfutsy/OmegaStar) | Free | Claude Code users | Turns the Claude Code you already use, with its browser, models and logins, into a team of AI employees with scoped objectives, who learn by talking and keep each lesson as a skill. |
+| [agent-manager](https://github.com/wainmann/agent-manager) | Free | Terminal agents on SSH hosts | Local terminal app that runs Claude Code, Codex, OpenCode, Cursor CLI, Kiro CLI and 9 more coding CLIs side by side, each in its own tmux session with live status, locally or on SSH hosts. |
+| [Codealong](https://github.com/codealong/codealong) | Free | Agents you already run | Open-source desktop app that tracks every Claude Code, Codex, OpenCode, Antigravity, and Cursor session already running on your machine by repo, worktree, and PR, with approvals from the MacBook notch, automated draft PR reviews, and multi-machine sync. |
 
 ---
 
@@ -554,6 +560,7 @@ Generate and manage data layers with AI.
 | [Nhost](https://nhost.io/) | Free tier | GraphQL Postgres apps | Open-source backend: Postgres, instant Hasura GraphQL API, auth, storage, and serverless functions. |
 | [Vectoree](https://vectoree.ai/) | Pay-as-you-go ($5 credit) | Coding-agent backends | One project key gives your coding agent models, auth, Postgres and storage, set up through a skill and CLI. |
 | [Prisma Postgres](https://www.prisma.io/postgres) | Free tier | Agent-provisioned Postgres | Managed Postgres that you or a coding agent can create from the terminal with `npx create-db@latest`, no account needed, and use with Prisma ORM. |
+| [iavica](https://iavica.com/) | Free tier | Single-file apps written by AI | The assistant connects the app from one sentence in the prompt, and it gets email sign-in, data synced across devices, sharing and hosting at its own subdomain. |
 
 ---
 
@@ -647,6 +654,7 @@ Tools that give AI agents persistent memory and context.
 | [Zep](https://github.com/getzep/zep) | Memory store | Long-term memory for AI assistants. Fast retrieval and summarization. |
 | [Mnemoverse](https://github.com/mnemoverse/mcp-memory-server) | Memory layer | Hosted long-term memory for coding agents over MCP, shared across Claude Code, Cursor, VS Code and Codex; rating a recalled memory as helpful or misleading re-ranks what comes back next. |
 | [Cloud Alter Ego](https://cloudalterego.cafeboon.com) | Context connector over MCP | Remote MCP connector that gives every AI chat your rules, profile and work history, stored as plain Markdown files in your own OneDrive, Google Drive, Dropbox, GitHub or Azure DevOps. |
+| [Astrolabio](https://glplabs.eu/en/astrolabio/) | Project notebook for coding agents | Native Mac menu bar app that keeps one plain-text notebook per project, with status, decisions, rules and to-dos, which Claude Code, Codex, Cursor and Antigravity read at the start of each session and update when they finish. |
 
 ---
 
@@ -669,6 +677,8 @@ Skills are reusable, versioned instruction packages (a `SKILL.md` file plus opti
 | [DESIGN:OS CLI](https://github.com/jangtrinh/design-os) | Skills + CLI | Free design skills for Claude Code, Codex, Gemini CLI and Antigravity that turn a plain-language UI brief into web or SwiftUI code and only mark it done after deterministic taste and accessibility gates pass. |
 | [Off Grid AI skills](https://github.com/off-grid-ai/skills) | Collection | 49 MIT-licensed skills that test each change in your real app and put every screen before and after on one review page, plus safe legacy changes, design, launch and growth. `npx skills add off-grid-ai/skills`. |
 | [SFXMint](https://github.com/sfxmint/sfxmint-mcp) | Skill + MCP server | Lets a coding agent find CC0 sound effects for a game or app by event, set or description and download them into the project with a free API key that has a daily limit. |
+| [wasp-agent-plugins](https://github.com/wasp-lang/wasp-agent-plugins) | Skills | Official skills for Claude Code and coding agents to scaffold, run, and deploy full-stack Wasp apps. |
+| [Sendbird Client Plugin](https://github.com/sendbird/sendbird-client-plugin) | Plugin + skills | 18 Apache-2.0 skills for Claude Code and Codex that add Sendbird Chat, UIKit, and Calls to iOS, Android, React, and React Native apps from Sendbird documentation and the SDK installed in the project, with a Sendbird account and App ID. |
 
 ---
 
@@ -757,6 +767,7 @@ Files and templates that help AI understand your codebase.
 | [agent-provider-configs](https://github.com/henrikdukefoss/agent-provider-configs) | Docs | Copy-paste base URL, key and model configs for 20 coding agents on any OpenAI- or Anthropic-compatible provider. |
 | [Vibe Coding Rules](https://github.com/getvibekits/vibe-coding-rules) | Collection | Free, MIT-licensed AGENTS.md, CLAUDE.md and Cursor rules files for 30 beginner project types, each pairing shared working rules with six stack-specific ones. |
 | [RulesFile](https://rulesfile.pages.dev) | Generator | Free in-browser generator for AGENTS.md, CLAUDE.md, Cursor rules and Copilot instructions across 46 stacks, with no sign-up. |
+| [Safe Vibe Coding Kit](https://github.com/berkantshn/safe-vibe-coding-kit) | Template | Free, MIT-licensed CLAUDE.md rules and slash commands for non-developers on Claude Code, with a gitleaks scan before every commit and approval before force push or deletions. |
 
 ### Prompt Templates
 
@@ -934,7 +945,7 @@ The most common objection to vibe coding is "the app demos well and ships insecu
 | [agent-qa](https://github.com/vostride/agent-qa) | Free (source-available) | Automated QA | Self-improving QA agent for natural-language web and mobile tests with memory, CLI, MCP, and skills. |
 | [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Free | Agent verification | Lets your coding agent open the deployed app in a real browser and check what it built. |
 | [OWASP Top 10 for LLM Applications](https://owasp.org/www-project-top-10-for-large-language-model-applications/) | Free | Reference | The standard list of risks for apps that call language models: prompt injection, insecure output handling, and more. |
-| [VibeRaven](https://github.com/ohad6k/VibeRaven) | Free tier | Vercel + Supabase launch checks | Checks repository migrations for missing RLS and writes findings for a coding agent to review before deployment. |
+| [VibeRaven](https://github.com/ohad6k/VibeRaven) | Free tier | PostgreSQL and Supabase launch checks | Flags missing RLS, keys exposed to the browser and unverified Stripe webhooks in a repo, and replays two-user statement orders on an in-process PostgreSQL to prove race-condition bugs and their fixes. |
 | [VibeFix](https://vibe-fixer.com) | Free check, paid fix | Live sign-up check | An AI agent signs up to your own deployed app like a new user and reports what breaks, with a screenshot. |
 | [Ironheights](https://github.com/Frank-Masciopinto/ironheights) | Free (Apache-2.0) | Vetting agent skills before install | Statically scans `SKILL.md` skill folders for prompt injection, hidden text, credential reads and remote-exec installs, then pins installed skills to a local baseline so later changes are caught. |
 | [nextjs-supabase-stripe-security-checker](https://github.com/edtrackai/nextjs-supabase-stripe-security-checker) | Free | Next.js + Supabase + Stripe apps | Runs 24 local checks for leaked service-role or Stripe secret keys, tables without RLS, missing Supabase Data API grants and unverified Stripe webhooks, as a CLI or GitHub Action. |
@@ -949,6 +960,10 @@ The most common objection to vibe coding is "the app demos well and ships insecu
 | [VibeSitter](https://vibesitter.app) | Free scan; paid monitoring | Read-only Supabase security checks | Scans public app surfaces and, after read-only OAuth, Supabase RLS and auth settings; findings include SQL/config fixes and an AI-tool prompt. |
 | [AsItIs](https://github.com/Katta041/asitis-agent-tools) | Free (MIT) | Checking agent instruction files | Read-only linter for CLAUDE.md, AGENTS.md, SKILL.md, Cursor rules and Copilot instructions that flags text hidden in HTML comments or invisible characters, files the agent never loads, broken `@` imports and vendor size limits, and runs as a CLI (`npx -y asitis lint`), GitHub Action or MCP server. |
 | [Speakeasy Control Plane](https://www.speakeasy.com/product/ai-control-plane) | Open source (AGPL-3.0), pay-as-you-go hosting | MCP access governance | Governs which MCP tools coding agents can call, with permissions tied to your identity provider, a policy check on every action, and a searchable log of every tool call. |
+| [Greenlit](https://greenlit.priberry.com) | Free (Apache-2.0) | Lovable, Bolt, v0 and Replit apps before launch | Grades a deployed app A to F for secret keys in its JavaScript bundles, a Supabase service-role key in the browser, source maps and missing security headers, with a fix prompt to paste back into the builder. |
+| [vetkit](https://vetkit.dev) | Free check and free monthly scan; paid full audits | Lovable, Bolt and Cursor apps on Supabase | Reads a GitHub repo without running it and flags server keys behind public `VITE_` variables, Supabase tables without RLS, policies that let users change their own role, committed secrets and vulnerable dependencies. |
+| [DevLab MCP Scanner](https://github.com/devlab-group/mcp-scanner) | Free (Apache-2.0) | Checking MCP servers before agents use them | In an MCP server's source code or npm/PyPI package it traces tool inputs to command, file and network sinks; on a live endpoint it checks whether a login is enforced; it also reports what it could not check. |
+| [Guardiano](https://glplabs.eu/en/guardiano/) | Free; Pro €49 one-time | Running coding agents on a Mac without reading code | Native Mac menu bar app that pauses Claude Code, Codex, Cursor and Antigravity before risky actions, such as deleting outside the project or running a script from the internet, asks Allow or Block in plain words, and in Pro keeps a 7-day copy of the files an agent changes. |
 
 ---
 
@@ -1110,6 +1125,7 @@ High-signal Hacker News threads where practitioners share real-world vibe coding
 | [Create Your First App](https://help.taskade.com/en/articles/11957643) | Beginner | Step-by-step Taskade Genesis tutorial. |
 | [Learn Taskade](https://www.taskade.com/learn) | Beginner | First-party tutorials, guides, and docs for Taskade Genesis, agents, and automations. |
 | [Create an app from a prompt](https://www.taskade.com/create) | Beginner | The live Taskade Genesis builder — one prompt to a running app. |
+| [Learn Magic](https://learnmagic.ai) | Beginner | Free beginner guide to Claude Code for people who have never coded, with a no-sign-up demo, short guides and copy-in build prompts. |
 
 ### YouTube & Video Tutorials
 
