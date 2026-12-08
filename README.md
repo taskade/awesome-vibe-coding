@@ -1156,7 +1156,7 @@ High-signal Hacker News threads where practitioners share real-world vibe coding
 | [Create Your First App](https://help.taskade.com/en/articles/11957643) | Beginner | Step-by-step Taskade Genesis tutorial. |
 | [Learn Taskade](https://www.taskade.com/learn) | Beginner | First-party tutorials, guides, and docs for Taskade Genesis, agents, and automations. |
 | [Create an app from a prompt](https://www.taskade.com/create) | Beginner | The live Taskade Genesis builder — one prompt to a running app. |
-| [Learn Magic](https://learnmagic.ai) | Beginner | Free starting point for people who have never coded: a no-sign-up demo builds a small working tool from one sentence, then short guides and copy-in build prompts. |
+| [Learn Magic](https://learnmagic.ai) | Beginner | Free beginner guide to Claude Code for people who have never coded, with a no-sign-up demo, short guides and copy-in build prompts. |
 
 ### YouTube & Video Tutorials
 
