@@ -463,7 +463,7 @@ AI that doesn't just assist — it works independently on complex tasks. [Creati
 
 | Tool | Pricing | Best For | Why It's Awesome |
 |------|---------|----------|------------------|
-| 🔥 [Taskade AI Agents](https://www.taskade.com/ai/agents) | Free tier | Business workflows | Agents with persistent memory that answer from your workspace data. They use frontier AI models from top AI labs, and paid plans let you pick the model. AI Teams (Pro and up) put several agents on one task. Built-in tools, custom commands, and skills. A password on a shared agent needs Pro and up. [How to Build →](https://www.taskade.com/blog/how-to-build-ai-agents) |
+| 🔥 [Taskade AI Agents](https://www.taskade.com/ai/agents) | Free tier | Business workflows | Agents with persistent memory that answer from your workspace data. They use frontier AI models from top AI labs, and paid plans add more models. AI Teams (Pro and up) put several agents on one task. Built-in tools, custom commands, and skills. A password on a shared agent needs Pro and up. [How to Build →](https://www.taskade.com/blog/how-to-build-ai-agents) |
 | [Devin](https://devin.ai/) | Usage-based | Full autonomy | Autonomous AI software engineer. Plans, codes, debugs, and deploys. Now generally available with usage-based pricing. [Alternatives →](https://www.taskade.com/blog/devin-ai-alternatives) |
 | 🔥 [OpenClaw](https://github.com/openclaw/openclaw) | Free | Personal AI agent | Self-hosted, model-agnostic personal agent you drive from iMessage, WhatsApp, or Slack. MIT. The most-starred repository on GitHub (387k+). |
 | [OpenHands](https://github.com/OpenHands/OpenHands) | Free | Open source Devin | Open-source autonomous coding agent (85k+ stars). Run locally or in cloud. |
