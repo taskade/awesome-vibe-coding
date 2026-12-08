@@ -476,6 +476,7 @@ Run many coding agents in parallel and keep them coordinated.
 | [Althar](https://github.com/AltharIDE/althar) | Open source | Coordinating coding agents | Desktop ADE that assigns requests to coding agents and routes their changes to another model for review. |
 | [OmegaStar](https://github.com/itsfutsy/OmegaStar) | Free | Claude Code users | Turns the Claude Code you already use, with its browser, models and logins, into a team of AI employees with scoped objectives, who learn by talking and keep each lesson as a skill. |
 | [agent-manager](https://github.com/wainmann/agent-manager) | Free | Terminal agents on SSH hosts | Local terminal app that runs Claude Code, Codex, OpenCode, Cursor CLI, Kiro CLI and 9 more coding CLIs side by side, each in its own tmux session with live status, locally or on SSH hosts. |
+| [Codealong](https://github.com/codealong/codealong) | Free | Agents you already run | Open-source desktop app that tracks every Claude Code, Codex, OpenCode, Antigravity, and Cursor session already running on your machine by repo, worktree, and PR, with approvals from the MacBook notch, automated draft PR reviews, and multi-machine sync. |
 
 ---
 
