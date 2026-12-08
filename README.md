@@ -699,6 +699,7 @@ Skills are reusable, versioned instruction packages (a `SKILL.md` file plus opti
 | [Off Grid AI skills](https://github.com/off-grid-ai/skills) | Collection | 49 MIT-licensed skills that test each change in your real app and put every screen before and after on one review page, plus safe legacy changes, design, launch and growth. `npx skills add off-grid-ai/skills`. |
 | [SFXMint](https://github.com/sfxmint/sfxmint-mcp) | Skill + MCP server | Lets a coding agent find CC0 sound effects for a game or app by event, set or description and download them into the project with a free API key that has a daily limit. |
 | [wasp-agent-plugins](https://github.com/wasp-lang/wasp-agent-plugins) | Skills | Official skills for Claude Code and coding agents to scaffold, run, and deploy full-stack Wasp apps. |
+| [Sendbird Client Plugin](https://github.com/sendbird/sendbird-client-plugin) | Plugin + skills | 18 Apache-2.0 skills for Claude Code and Codex that add Sendbird Chat, UIKit, and Calls to iOS, Android, React, and React Native apps from Sendbird documentation and the SDK installed in the project, with a Sendbird account and App ID. |
 
 ---
 
