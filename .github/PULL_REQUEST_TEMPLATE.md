@@ -13,11 +13,15 @@
 ## Checklist
 
 - [ ] I have read the [CONTRIBUTING guidelines](../CONTRIBUTING.md)
-- [ ] Tool/resource follows the awesome list format
-- [ ] Links are working and tested
-- [ ] Entry includes: Tool name, Pricing, Best For, Why It's Awesome
+- [ ] One tool in this pull request, as one table row at the bottom of its table
+- [ ] The row matches the columns of that table, and the description is one sentence
+- [ ] The link is live and has no tracking parameters
+- [ ] There is a commit, release, or product update in the last 90 days
+- [ ] An open-source project has a license file, and its repository is at least 30 days old
+- [ ] No row in the table already does the same job
 - [ ] No promotional/marketing language (focus on utility)
-- [ ] Alphabetical order maintained (if applicable)
+- [ ] I say below if I built this tool or work for its maker
+- [ ] I did not send this entry to 5 or more curated lists in the last 30 days
 
 ## Additional Context
 
