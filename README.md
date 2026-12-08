@@ -435,6 +435,7 @@ Run many coding agents in parallel and keep them coordinated.
 | [Muxflow](https://github.com/gal064/muxflow) | Free | Agents on remote hosts | Open-source (MIT) desktop app for macOS and Linux that runs Claude Code, Codex and pi in tmux sessions on local or SSH hosts, with notifications on desktop and Android when an agent finishes or needs input, voice replies, and screenshot paste into remote sessions. |
 | [agent-manager](https://github.com/wainmann/agent-manager) | Free | Terminal agents on SSH hosts | Local terminal app that runs Claude Code, Codex, OpenCode, Cursor CLI, Kiro CLI and 9 more coding CLIs side by side, each in its own tmux session with live status, locally or on SSH hosts. |
 | [Codealong](https://github.com/codealong/codealong) | Free | Agents you already run | Open-source desktop app that tracks every Claude Code, Codex, OpenCode, Antigravity, and Cursor session already running on your machine by repo, worktree, and PR, with approvals from the MacBook notch, automated draft PR reviews, and multi-machine sync. |
+| [intentic](https://github.com/intentic/intentic) | Free | Sandboxed agents you steer from any device | Open-source (MIT) workspace that gives each Claude Code, Codex, Grok, Kimi Code, Antigravity or ACP agent a Docker sandbox and git worktree on your own laptop, desktop or VPS, keeps runs going after the browser closes, and holds each change for per-hunk review before it lands. |
 
 ---
 
