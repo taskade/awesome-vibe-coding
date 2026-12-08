@@ -987,6 +987,7 @@ The most common objection to vibe coding is "the app demos well and ships insecu
 | [Greenlit](https://greenlit.priberry.com) | Free (Apache-2.0) | Lovable, Bolt, v0 and Replit apps before launch | Grades a deployed app A to F for secret keys in its JavaScript bundles, a Supabase service-role key in the browser, source maps and missing security headers, with a fix prompt to paste back into the builder. |
 | [vetkit](https://vetkit.dev) | Free check and free monthly scan; paid full audits | Lovable, Bolt and Cursor apps on Supabase | Reads a GitHub repo without running it and flags server keys behind public `VITE_` variables, Supabase tables without RLS, policies that let users change their own role, committed secrets and vulnerable dependencies. |
 | [DevLab MCP Scanner](https://github.com/devlab-group/mcp-scanner) | Free (Apache-2.0) | Checking MCP servers before agents use them | In an MCP server's source code or npm/PyPI package it traces tool inputs to command, file and network sinks; on a live endpoint it checks whether a login is enforced; it also reports what it could not check. |
+| [Guardiano](https://glplabs.eu/en/guardiano/) | Free; Pro €49 one-time | Running coding agents on a Mac without reading code | Native Mac menu bar app that pauses Claude Code, Codex, Cursor and Antigravity before risky actions, such as deleting outside the project or running a script from the internet, asks Allow or Block in plain words, and in Pro keeps a 7-day copy of the files an agent changes. |
 
 ---
 
