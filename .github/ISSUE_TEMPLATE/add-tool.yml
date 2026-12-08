@@ -108,6 +108,12 @@ body:
           required: true
         - label: Open-source projects include a **license file** and a README with setup steps (if applicable).
           required: true
+        - label: An open-source project has a repository that is **at least 30 days old** (if applicable).
+          required: true
+        - label: No row in the target table **already does the same job**.
+          required: true
+        - label: I did **not** send this entry to 5 or more curated lists in the last 30 days.
+          required: true
 
   - type: textarea
     id: context

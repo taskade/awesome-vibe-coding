@@ -18,6 +18,9 @@ Every entry must meet all of these:
 3. **Recent activity** — A commit, release, or product update in the last 90 days.
 4. **Real value** — The description explains what the tool does and why it matters, not marketing copy.
 5. **One entry per PR** — Add one tool per pull request so we can review it quickly.
+6. **Repository age** — An open-source project needs a repository that is at least 30 days old.
+7. **A new function** — The entry does a job that no row in its table does today. Read the table first.
+8. **Disclosure** — Say in the pull request if you built the tool or work for its maker.
 
 ## How to Submit
 
@@ -35,6 +38,7 @@ Every entry must meet all of these:
 - One sentence per description. End it with a period.
 - Use the product's own name and capitalization.
 - Do not add badges, images, or emoji to a row.
+- Do not add tracking parameters such as `?ref=` or `utm_` to a URL.
 - Do not edit other rows in the same PR.
 
 ## What We Close
@@ -42,7 +46,9 @@ Every entry must meet all of these:
 - Tools that are only a chat interface
 - Archived, abandoned, or unlicensed projects
 - Paywalled resources with no substantial free content
-- Entries that a bot or account submits to many unrelated lists at once
+- Mass submissions: an entry that goes to 5 or more curated lists in 30 days. We make one exception, for a tool with 50 or more GitHub stars or a user base that we can verify, such as package downloads or public adopters.
+- Entries that repeat the job of a row that is already in the table
+- Entries that are outside the scope of the list, which is tools and resources that build software with AI
 - PRs that stay silent for 60 days after a review request
 
 ## Questions
