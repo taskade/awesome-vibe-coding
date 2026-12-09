@@ -749,6 +749,7 @@ Pre-configured projects optimized for vibe coding workflows.
 | [create-t3-app](https://create.t3.gg/) | Next.js + tRPC | Type-safe full-stack. Great AI context from TypeScript. |
 | [Wasp](https://wasp.sh/) | React + Node | Rails-like full-stack framework for React, Node.js and Prisma, with first-party rule files, skills and plugins for coding agents. |
 | [Kiro Boilerplates](https://github.com/topics/kiro-ide) | Various | Community templates for Amazon Kiro spec-driven development. |
+| [Taskade App Kit Template](https://github.com/taskade/app-kit-template) | Taskade Genesis | MIT-licensed template for a Taskade Genesis app kit: projects, AI agents, automations and app UI as JSON files that you fork, edit and import into a Taskade workspace. |
 
 ---
 
