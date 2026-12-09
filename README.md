@@ -86,7 +86,7 @@ Pick the row that matches what you want to do.
 |------------|------------|---------|
 | Understand the idea first | [What is Vibe Coding?](https://www.taskade.com/blog/what-is-vibe-coding) | — |
 | Build an app without writing code | Taskade Genesis, Base44, Bolt | [AI App Builders](#ai-app-builders) |
-| Code faster in my editor | Cursor, Google Antigravity, Devin Desktop | [AI Code Editors](#ai-code-editors) |
+| Code faster in my editor | Grok Build (formerly Cursor), Google Antigravity, Devin Desktop | [AI Code Editors](#ai-code-editors) |
 | Work from the terminal | Claude Code, OpenCode, Pi | [CLI & Terminal Tools](#cli--terminal-tools) |
 | Run agents that work on their own | OpenClaw, Devin, OpenHands | [AI Agents & Autonomous Coding](#ai-agents--autonomous-coding) |
 | Generate a website | Taskade AI Websites, Playcode, Framer | [AI Website Builders](#ai-website-builders) |
@@ -95,7 +95,7 @@ Pick the row that matches what you want to do.
 | Learn from people who do this daily | Essential reading and HN threads | [Learning Resources](#learning-resources) |
 | Meet other builders | Discord servers, subreddits, forums | [Communities](#communities) |
 
-**By experience level.** Beginners start with [Taskade Genesis](#no-code--workspace-powered) or [Bolt](#code-generating). Intermediate users start with [Cursor](#full-ides) or [Claude Code](#ai-coding-clis). Advanced users go to [AI Frameworks & SDKs](#ai-frameworks--sdks).
+**By experience level.** Beginners start with [Taskade Genesis](#no-code--workspace-powered) or [Bolt](#code-generating). Intermediate users start with [Grok Build](#full-ides) or [Claude Code](#ai-coding-clis). Advanced users go to [AI Frameworks & SDKs](#ai-frameworks--sdks).
 
 ---
 
@@ -251,7 +251,7 @@ The fastest way to pick: do you want **code you own and deploy yourself**, or a 
 
 > **The honest tradeoff:** **Taskade Genesis** ships the app live, with database, sign-in, and AI agents already connected. Page visits on a published app use no credits, and AI work that a visitor starts uses the owner's credits. On Pro and up, you can also read the app code in the Code tab, export it to GitHub, or download it as a `.tsk` file. Code generators (Bolt, Lovable, v0) start from **source you own** and take it to the stack and the host that you pick. [Compare builders →](https://www.taskade.com/blog/best-ai-app-builders)
 
-**Quick router:** No-code living app, code export on Pro and up → **Taskade Genesis** · Code-first build → Bolt / Lovable / v0 · IDE refactoring → [Cursor / Windsurf](#ai-code-editors) · Terminal-first → [Claude Code / Aider](#cli--terminal-tools) · Website in 30s → [AI Website Builders](#ai-website-builders)
+**Quick router:** No-code living app, code export on Pro and up → **Taskade Genesis** · Code-first build → Bolt / Lovable / v0 · IDE refactoring → [Grok Build / Devin Desktop](#ai-code-editors) · Terminal-first → [Claude Code / Aider](#cli--terminal-tools) · Website in 30s → [AI Website Builders](#ai-website-builders)
 
 ---
 
@@ -325,7 +325,7 @@ Complete development environments rebuilt for AI-first workflows.
 
 | Tool | Pricing | Best For | Why It's Awesome |
 |------|---------|----------|------------------|
-| 🔥 [Cursor](https://cursor.com) | Free tier | Professional dev | VS Code fork with codebase-aware AI. Edits many files in one pass. [Read Review →](https://www.taskade.com/blog/cursor-review) · [Compare to Taskade Genesis →](https://www.taskade.com/blog/taskade-genesis-vs-cursor) · [Alternatives →](https://www.taskade.com/blog/best-cursor-alternatives) |
+| 🔥 [Grok Build (formerly Cursor)](https://grok.com/product/build) | Free tier | Professional dev | VS Code fork with codebase-aware AI that edits many files in one pass. SpaceX bought Cursor in August 2026 and renamed it Grok Build on November 30, 2026. [Read Review →](https://www.taskade.com/blog/cursor-review) · [Compare to Taskade Genesis →](https://www.taskade.com/blog/taskade-genesis-vs-cursor) · [Alternatives →](https://www.taskade.com/blog/best-cursor-alternatives) |
 | 🔥 [Devin Desktop (formerly Windsurf)](https://devin.ai/desktop) | Free tier | Multi-file refactoring | Cognition renamed Windsurf to Devin Desktop in June 2026. The Cascade agent reads your whole codebase and runs terminal commands. [Review →](https://www.taskade.com/blog/windsurf-review) · [Compare to Taskade Genesis →](https://www.taskade.com/blog/taskade-genesis-vs-windsurf) · [Alternatives →](https://www.taskade.com/blog/windsurf-alternatives) |
 | 🔥 [Google Antigravity](https://antigravity.google/) | Free tier | Agent-first IDE | Google's agent-first IDE. Version 2.0 adds multi-agent orchestration, subagents, and scheduled background tasks. |
 | [Trae](https://www.trae.ai/) | Free | ByteDance IDE | Next-gen IDE with dual modes and free access to frontier models. Built on VS Code with JetBrains aesthetics. |
@@ -371,10 +371,10 @@ Full-featured coding agents that work from the command line.
 | 🔥 [Claude Code](https://github.com/anthropics/claude-code) | Usage-based | Professional dev | Anthropic's official CLI. Understands your codebase, executes tasks, handles git workflows. |
 | [OpenAI Codex CLI](https://github.com/openai/codex) | Usage-based | GPT users | OpenAI's terminal coding agent. Natural language to code execution. |
 | [Gemini CLI](https://github.com/google-gemini/gemini-cli) | Free tier | Google ecosystem | Google's open-source AI agent. Brings Gemini directly to your terminal. |
-| 🔥 [OpenCode](https://github.com/anomalyco/opencode) | Free | Terminal-first coding | Open-source terminal coding agent with 200k+ stars, one of the largest projects in the space. |
-| 🔥 [Pi](https://github.com/earendil-works/pi) | Free | Minimal harness | Deliberately minimal terminal coding agent: a system prompt under 1,000 tokens, no MCP, no subagents. 96k+ stars. |
+| 🔥 [OpenCode](https://github.com/anomalyco/opencode) | Free | Terminal-first coding | Open-source terminal coding agent with 231k+ stars, one of the largest projects in the space. |
+| 🔥 [Pi](https://github.com/earendil-works/pi) | Free | Minimal harness | Deliberately minimal terminal coding agent: a system prompt under 1,000 tokens, no MCP, no subagents. 126k+ stars. |
 | [Antigravity CLI](https://github.com/google-antigravity/antigravity-cli) | Free tier | Google ecosystem | Google's Go terminal agent with Skills, Hooks, and Subagents. Companion to the Antigravity IDE. |
-| [Grok Build](https://github.com/xai-org/grok-build) | Free | Parallel subagents | xAI's Rust TUI coding agent. 8 parallel subagents, 2M-token context, Apache-2.0. |
+| [Grok Build TUI](https://github.com/xai-org/grok-build) | Free | Parallel subagents | Terminal app of Grok Build from SpaceXSI (formerly xAI). A Rust TUI coding agent that runs up to 32 subagents at once by default. Apache-2.0. |
 | [Crush](https://github.com/charmbracelet/crush) | Free | TUI workflows | Terminal-native AI coding agent with a polished TUI experience. |
 | [Qwen Code](https://github.com/QwenLM/qwen-code) | Free | Qwen users | Open-source coding CLI optimized for Qwen coder models. |
 | [Kimi Code CLI (formerly Kimi CLI)](https://github.com/MoonshotAI/kimi-code) | Free tier | Long-context workflows | Terminal coding agent from Moonshot AI. It replaces the archived Python Kimi CLI. |
@@ -503,7 +503,7 @@ Generate UI components, not entire applications.
 | 🔥 [V0](https://v0.app) | Free tier | React/shadcn | Vercel's AI generates React components that are ready for production. [Review →](https://www.taskade.com/blog/v0-review) · [Compare to Taskade Genesis →](https://www.taskade.com/blog/taskade-genesis-vs-v0) · [Alternatives →](https://www.taskade.com/blog/v0-alternatives) |
 | [Claude Artifacts](https://claude.ai) | Free tier | Quick prototypes | Generate interactive React components in chat. |
 | [ChatGPT Canvas](https://chatgpt.com) | Plus/Team | Iteration | Edit code collaboratively with GPT-5. |
-| 🔥 [OpenDesign](https://github.com/nexu-io/open-design) | Free | Agent-driven design | Local-first, bring-your-own-key design workspace that turns your coding agent into a design engine. 91k+ stars in four months. |
+| 🔥 [OpenDesign](https://github.com/nexu-io/open-design) | Free | Agent-driven design | Local-first, bring-your-own-key design workspace that turns your coding agent into a design engine. 111k+ stars in four months. |
 | [Onlook](https://github.com/onlook-dev/onlook) | Free | Visual React editing | Open-source "Cursor for designers". Edit a live React + Tailwind app visually; changes land in code. |
 | [Claude Design](https://www.anthropic.com/news/claude-design-anthropic-labs) | Subscription | Prototypes and decks | Anthropic Labs tool that turns prompts, images, and codebases into prototypes, slides, and mockups. |
 | [HeroUI Chat](https://www.heroui.chat/) | Free tier | UI generation | Generate app UIs and components from prompts with iterative refinement. |
@@ -586,9 +586,9 @@ The most popular MCP servers in 2026, ranked by community adoption.
 |--------|-------------|------------------|
 | [Context7](https://github.com/upstash/context7) | Injects version-specific library docs into AI prompts | #1 most popular MCP server. Eliminates hallucinated APIs. By Upstash. |
 | [Desktop Commander](https://github.com/wonderwhy-er/DesktopCommanderMCP) | Terminal control, file search, and diff editing | 26K+ weekly downloads. Supports Excel, PDF, DOCX reading. |
-| [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Wires agents to a live Chrome over the DevTools Protocol | Official Google server. The standard answer to "the agent cannot see what it built". 49k+ stars. |
+| [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Wires agents to a live Chrome over the DevTools Protocol | Official Google server. The standard answer to "the agent cannot see what it built". 62k+ stars. |
 | [Serena](https://github.com/oraios/serena) | Symbol-level code retrieval and editing | Semantic navigation for large codebases. 28k+ stars. |
-| [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | Indexes a codebase into a persistent knowledge graph | 158 languages, single binary. 40k+ stars. |
+| [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | Indexes a codebase into a persistent knowledge graph | 158 languages, single binary. 49k+ stars. |
 
 > **See also:** [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) (92K+ ★) for the full community-curated MCP server directory.
 
@@ -614,7 +614,7 @@ Tools that give AI agents persistent memory and context.
 |------|------|------------------|
 | [ContextStream](https://contextstream.io) | Shared project context MCP | Hosted MCP server that gives Cursor, Claude Code, Codex and Grok shared project context, with semantic code search, dependency graphs and saved team decisions. |
 | [Blume](https://blume.codes/) | Desktop context companion | Monitors coding-agent sessions, surfaces the rules, skills, and hooks shaping each run, proposes reviewable context improvements, and keeps chat history local. |
-| [Headroom](https://github.com/headroomlabs-ai/headroom) | Context compression | Compresses tool output, logs, and RAG chunks before they reach the model. About 20% fewer tokens. Library, proxy, and MCP server. 67k+ stars. |
+| [Headroom](https://github.com/headroomlabs-ai/headroom) | Context compression | Compresses tool output, logs, and RAG chunks before they reach the model. About 20% fewer tokens. Library, proxy, and MCP server. 81k+ stars. |
 | [Beads](https://github.com/gastownhall/beads) | Issue and memory ledger | Version-controlled ledger for agent work so sessions resume after crashes. 26k+ stars. |
 | [TASKS.md](https://github.com/taskade/tasks.md) | Build ledger | What was asked, decided, and built with evidence. Next session starts from the file, not from memory. |
 | [mem0](https://github.com/mem0ai/mem0) | Memory layer | Self-improving memory for AI agents. Learns from interactions. |
@@ -632,11 +632,11 @@ Skills are reusable, versioned instruction packages (a `SKILL.md` file plus opti
 
 | Resource | Type | Why It's Awesome |
 |----------|------|------------------|
-| [Agent Skills Specification](https://github.com/agentskills/agentskills) | Spec | The open `SKILL.md` standard. 24k+ stars. Start here to understand the format. |
+| [Agent Skills Specification](https://github.com/agentskills/agentskills) | Spec | The open `SKILL.md` standard. 28k+ stars. Start here to understand the format. |
 | [TASKS.md](https://github.com/taskade/tasks.md) | Spec + skill | The build ledger a coding agent keeps. What was asked, decided, and built with evidence. `npx skills add taskade/tasks.md`. |
-| [superpowers](https://github.com/obra/superpowers) | Skills + methodology | Agentic skills framework and software-development methodology. 277k+ stars, the second most-starred repository in this space. |
-| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | Collection | Production engineering skills for coding agents from Addy Osmani. 89k+ stars. |
-| [skills.sh](https://github.com/vercel-labs/skills) | Package manager | `npx skills add owner/repo` installs a skill across 40+ agents. From Vercel Labs. 29k+ stars. |
+| [superpowers](https://github.com/obra/superpowers) | Skills + methodology | Agentic skills framework and software-development methodology. 335k+ stars, the second most-starred repository in this space. |
+| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | Collection | Production engineering skills for coding agents from Addy Osmani. 123k+ stars. |
+| [skills.sh](https://github.com/vercel-labs/skills) | Package manager | `npx skills add owner/repo` installs a skill across 40+ agents. From Vercel Labs. 42k+ stars. |
 | [Claude Code Plugins](https://github.com/anthropics/claude-code/tree/main/plugins) | Examples | Official plugin and skill examples for Claude Code. |
 | [Taskade Skills](https://github.com/taskade/skills) | Collection | MIT-licensed skills that teach Claude Code, Cursor, Codex, and other agents to build Taskade apps, agents, and automations through the hosted Taskade MCP server, which is part of every paid plan. `npx skills add taskade/skills`. |
 | [Alfred (formerly Off Grid AI skills)](https://github.com/wednesday-solutions/alfred) | Collection | 15 MIT-licensed skills from Wednesday Solutions that test each change in your real app, put the results on one review page, and change old code safely. Paid Pro playbooks are sold separately. `npx skills add wednesday-solutions/alfred`. |
@@ -990,7 +990,7 @@ The evolution from code assistance to autonomous agents represents a fundamental
 **The Spectrum:**
 1. **Code Completion** (Copilot) — Suggests next lines
 2. **Code Generation** (ChatGPT) — Writes functions from descriptions
-3. **Agentic Coding** (Cursor, Devin) — Plans, implements, and iterates
+3. **Agentic Coding** (Grok Build, Devin) — Plans, implements, and iterates
 
 **Learn more:**
 - [Agentic AI Systems](https://www.taskade.com/blog/agentic-ai-systems) — How autonomous coding workflows operate
@@ -1139,7 +1139,7 @@ Where to learn, share, and get help.
 | [Taskade App Factory](https://www.taskade.com/apps) | Web | Browse live Taskade Genesis apps and clone App Kits. |
 | [Taskade (@taskade)](https://www.taskade.com/@taskade) | Web | Official Taskade profile — published apps, agents, and templates. |
 | [Claude Developers Discord](https://discord.gg/anthropic) | Discord | Official Anthropic community. Claude Code help and discussion. |
-| [Cursor Discord](https://discord.gg/cursor) | Discord | Cursor-specific help. 100k+ members. |
+| [Cursor Discord](https://discord.gg/cursor) | Discord | Help for Cursor, now named Grok Build. 39k+ members. |
 | [Cline Discord](https://discord.gg/cline) | Discord | Cline extension community. MCP discussions. |
 | [Replit Community](https://replit.com/community) | Web | Share and fork Replit projects. |
 
@@ -1394,7 +1394,7 @@ Key terms in the vibe coding ecosystem.
 
 | Term | Definition |
 |------|------------|
-| **Agentic IDE** | Development environment where AI acts as an autonomous collaborator, not just an assistant. Examples: Cursor, Antigravity, Devin Desktop, Kiro. |
+| **Agentic IDE** | Development environment where AI acts as an autonomous collaborator, not just an assistant. Examples: Grok Build (formerly Cursor), Antigravity, Devin Desktop, Kiro. |
 | **Agentic Workflow** | Multi-step processes where AI agents coordinate to complete complex tasks. |
 | **Code Generation** | AI producing actual source code that developers can modify and deploy. |
 | **Context Window** | The amount of text (measured in tokens) an AI can consider at once. Larger = better codebase understanding. |
@@ -1444,32 +1444,19 @@ The vocabulary every non-technical builder should know before shipping an AI-gen
 
 ## Contributing
 
-Contributions welcome! This awesome list is maintained by the community.
-
-### How to Contribute
-
-Found a great vibe coding tool? [Add it here](CONTRIBUTING.md)!
-
-**What we're looking for:**
-- ✅ New AI coding tools (especially open-source)
-- ✅ Vibe coding tutorials and guides
-- ✅ Real-world case studies and showcases
-- ✅ Community resources and best practices
-
-**Quick contribution:** [Edit README.md](https://github.com/taskade/awesome-vibe-coding/edit/main/README.md) directly!
+This list is maintained by [Taskade](https://www.taskade.com), with contributions from the community. Read [CONTRIBUTING.md](CONTRIBUTING.md) before you open a pull request.
 
 ### Adding a Tool
 
-When adding a new tool, add one table row that includes:
-- **Pricing** — Free tier, paid, or open source
-- **Best For** — Who benefits most
-- **Why It's Awesome** — What makes it stand out (not marketing fluff)
+1. Add one tool per pull request, as one table row at the bottom of the right table.
+2. Fill the columns of that table. Most tables use Pricing, Best For, and one sentence on what the tool does.
+3. Make sure that the tool does a job that no row in the table does today.
 
-Every entry must have a live URL, a license, documentation, and a commit in the last 90 days. We close pull requests that are part of a mass submission campaign across many lists.
+Every entry needs a live URL, a license and documentation for open-source projects, and a commit, release, or product update in the last 90 days. An open-source repository must be at least 30 days old. We close an entry that went to 5 or more curated lists in 30 days, unless the tool has 50 or more GitHub stars or a user base that we can verify.
 
 ### Star, share, and cite
 
-**[Star this repo](https://github.com/taskade/awesome-vibe-coding/stargazers)** if it helped you find a tool — stars are how GitHub surfaces lists to the next builder.
+**[Star this repo](https://github.com/taskade/awesome-vibe-coding)** if it helped you find a tool — stars are how GitHub surfaces lists to the next builder.
 
 - **Canonical list URL:** `https://github.com/taskade/awesome-vibe-coding` (link here when you cite “awesome vibe coding”; forks are not maintained as the index).
 - **Add a tool:** [CONTRIBUTING.md](CONTRIBUTING.md) — one row, one PR, live URL required.
