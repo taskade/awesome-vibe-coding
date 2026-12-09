@@ -642,6 +642,7 @@ Skills are reusable, versioned instruction packages (a `SKILL.md` file plus opti
 | [Alfred (formerly Off Grid AI skills)](https://github.com/wednesday-solutions/alfred) | Collection | 15 MIT-licensed skills from Wednesday Solutions that test each change in your real app, put the results on one review page, and change old code safely. Paid Pro playbooks are sold separately. `npx skills add wednesday-solutions/alfred`. |
 | [wasp-agent-plugins](https://github.com/wasp-lang/wasp-agent-plugins) | Skills | Official Wasp skills for Claude Code and other coding agents that add features to, run, and deploy full-stack Wasp apps. |
 | [Sendbird Client Plugin](https://github.com/sendbird/sendbird-client-plugin) | Plugin + skills | 18 Apache-2.0 skills for Claude Code and Codex that add Sendbird Chat, UIKit, and Calls to iOS, Android, React, and React Native apps from Sendbird documentation and the SDK installed in the project, with a Sendbird account and App ID. |
+| [Mint Three.js Skills](https://github.com/mintdotgg/mint-threejs-skills) | Collection | Eight MIT-licensed skills that guide a coding agent through Three.js and WebGL apps and games, from scene design and gameplay to profiling and release QA, with an optional Playwright visual QA harness. |
 
 ---
 
