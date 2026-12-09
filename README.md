@@ -20,7 +20,7 @@ Vibe coding means that you describe software in plain English and AI builds it. 
 
 **How to use this list.** Each section holds one or more tables. Every entry gives the pricing model, the audience it fits, and one sentence on what the tool does. If the term is new to you, read [What is Vibe Coding?](https://www.taskade.com/blog/what-is-vibe-coding) first, then start at [Start Here](#start-here).
 
-**How to contribute.** Add one tool per pull request. Every entry needs a live URL, a license, documentation, and a commit in the last 90 days. Read [CONTRIBUTING.md](CONTRIBUTING.md) for the full quality bar.
+**How to contribute.** Add one tool per pull request. Every entry needs a live URL and a commit, release, or product update in the last 90 days. An open-source entry also needs a license and documentation. Read [CONTRIBUTING.md](CONTRIBUTING.md) for the full quality bar.
 
 ## Contents
 
@@ -455,7 +455,7 @@ AI that doesn't just assist — it works independently on complex tasks. [Creati
 | [OpenCode](https://github.com/anomalyco/opencode) | Free | Coordination | Open-source coding agent for iterative implementation and review loops. |
 | [Parallel Code](https://github.com/johannesjo/parallel-code) | Free | Parallel local agents | Open-source desktop app for running Claude Code, Codex CLI, Gemini CLI, and other terminal agents in parallel, with per-task Git worktrees, terminal panes, diff review, and merge controls. |
 | [DevIntern](https://github.com/getdevintern/devintern) | Free tier | Ticket-to-PR workflows | Turns Jira, Linear, GitHub, and other tickets into self-reviewed pull requests with the coding agent of your choice, on your machines with your own keys. |
-| [PinkCode](https://github.com/3xian/PinkCode) | Free | Grok Build GUI | Open-source desktop workspace for parallel Grok Build coding sessions with live activity, usage, file-change review, and permission controls. |
+| [PinkCode](https://github.com/3xian/PinkCode) | Free | Grok Build TUI GUI | Open-source desktop workspace for parallel Grok Build TUI sessions with live activity, usage, file-change review, and permission controls. |
 | [Orbi](https://orbi.build/) | Free (self-hosted) | GitHub issue to release | Takes a GitHub Issue labelled ai-ready to a pull request, has a separate review session check it against the acceptance criteria, merges only reviewed work, and cuts a tagged release. |
 | [Buddy](https://buddy.works/docs/ai-agents) | Free tier | Agents in CI/CD | Runs Claude Code, Codex, Cursor, and other coding agents as pipeline actions on events such as an opened pull request, or in isolated cloud sandboxes with your repository fetched in. |
 
@@ -503,7 +503,7 @@ Generate UI components, not entire applications.
 | 🔥 [V0](https://v0.app) | Free tier | React/shadcn | Vercel's AI generates React components that are ready for production. [Review →](https://www.taskade.com/blog/v0-review) · [Compare to Taskade Genesis →](https://www.taskade.com/blog/taskade-genesis-vs-v0) · [Alternatives →](https://www.taskade.com/blog/v0-alternatives) |
 | [Claude Artifacts](https://claude.ai) | Free tier | Quick prototypes | Generate interactive React components in chat. |
 | [ChatGPT Canvas](https://chatgpt.com) | Plus/Team | Iteration | Edit code collaboratively with GPT-5. |
-| 🔥 [OpenDesign](https://github.com/nexu-io/open-design) | Free | Agent-driven design | Local-first, bring-your-own-key design workspace that turns your coding agent into a design engine. 111k+ stars in four months. |
+| 🔥 [OpenDesign](https://github.com/nexu-io/open-design) | Free | Agent-driven design | Local-first, bring-your-own-key design workspace that turns your coding agent into a design engine. 111k+ stars since April 2026. |
 | [Onlook](https://github.com/onlook-dev/onlook) | Free | Visual React editing | Open-source "Cursor for designers". Edit a live React + Tailwind app visually; changes land in code. |
 | [Claude Design](https://www.anthropic.com/news/claude-design-anthropic-labs) | Subscription | Prototypes and decks | Anthropic Labs tool that turns prompts, images, and codebases into prototypes, slides, and mockups. |
 | [HeroUI Chat](https://www.heroui.chat/) | Free tier | UI generation | Generate app UIs and components from prompts with iterative refinement. |
@@ -1444,7 +1444,7 @@ The vocabulary every non-technical builder should know before shipping an AI-gen
 
 ## Contributing
 
-This list is maintained by [Taskade](https://www.taskade.com), with contributions from the community. Read [CONTRIBUTING.md](CONTRIBUTING.md) before you open a pull request.
+Read [CONTRIBUTING.md](CONTRIBUTING.md) before you open a pull request.
 
 ### Adding a Tool
 
@@ -1452,7 +1452,7 @@ This list is maintained by [Taskade](https://www.taskade.com), with contribution
 2. Fill the columns of that table. Most tables use Pricing, Best For, and one sentence on what the tool does.
 3. Make sure that the tool does a job that no row in the table does today.
 
-Every entry needs a live URL, a license and documentation for open-source projects, and a commit, release, or product update in the last 90 days. An open-source repository must be at least 30 days old. We close an entry that went to 5 or more curated lists in 30 days, unless the tool has 50 or more GitHub stars or a user base that we can verify.
+Every entry needs a live URL, a license and documentation for open-source projects, and a commit, release, or product update in the last 90 days. An open-source repository must be at least 30 days old. We close an entry that went to 5 or more curated lists in 30 days. A tool with 50 or more GitHub stars, or a user base that we can verify, is the exception.
 
 ### Star, share, and cite
 
