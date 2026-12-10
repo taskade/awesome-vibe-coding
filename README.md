@@ -643,6 +643,7 @@ Skills are reusable, versioned instruction packages (a `SKILL.md` file plus opti
 | [wasp-agent-plugins](https://github.com/wasp-lang/wasp-agent-plugins) | Skills | Official Wasp skills for Claude Code and other coding agents that add features to, run, and deploy full-stack Wasp apps. |
 | [Sendbird Client Plugin](https://github.com/sendbird/sendbird-client-plugin) | Plugin + skills | 18 Apache-2.0 skills for Claude Code and Codex that add Sendbird Chat, UIKit, and Calls to iOS, Android, React, and React Native apps from Sendbird documentation and the SDK installed in the project, with a Sendbird account and App ID. |
 | [Mint Three.js Skills](https://github.com/mintdotgg/mint-threejs-skills) | Collection | Eight MIT-licensed skills that guide a coding agent through Three.js and WebGL apps and games, from scene design and gameplay to profiling and release QA, with an optional Playwright visual QA harness. |
+| [MicroKit UI](https://github.com/henriquegpb/microkit) | Skill + registry | MIT-licensed skill that audits a React interface for missing interaction feedback, such as async buttons with no pending state or destructive actions with no safeguard, and installs matching accessible components from its shadcn registry. |
 
 ---
 
