@@ -1138,6 +1138,7 @@ Channels that teach vibe coding.
 | *AI-Assisted Programming* | Tom Taulli | Practical guide to coding with AI. |
 | *Prompt Engineering for Developers* | Various | O'Reilly coverage of prompt techniques. |
 | [*Vibe Coding with Confidence*](https://zalt.me/guides/vibe-coding) | Mahmoud Zalt | Web handbook on shipping AI-built apps beyond the demo: plan, build, debug, harden, ship, operate, scale. |
+| [Web Fundamentals for Vibe Coders](https://programmingvalley.com/book/web-fundamentals-for-vibe-coders/) | Amr Abdelkarem | Free 156-page guide to web fundamentals with 50 diagrams, tested code examples, and practical exercises for AI-assisted developers. |
 
 ---
 
