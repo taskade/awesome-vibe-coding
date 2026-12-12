@@ -40,6 +40,8 @@ Every entry must meet all of these:
 - Do not add badges, images, or emoji to a row.
 - Do not add tracking parameters such as `?ref=` or `utm_` to a URL.
 - Do not edit other rows in the same PR.
+- Line up the pipes of your row with the other rows of the table. Pad each cell with spaces. If your row is wider than the other rows, pad the other rows of that table too. This is the only change to other rows that we accept.
+- Run `npx awesome-lint` before you open the pull request. CI runs the same check.
 
 ## What We Close
 
