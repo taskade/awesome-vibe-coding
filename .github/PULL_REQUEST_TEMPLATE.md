@@ -16,6 +16,7 @@
 - [ ] One tool in this pull request, as one table row at the bottom of its table
 - [ ] The row matches the columns of that table, and the description is one sentence
 - [ ] The link is live and has no tracking parameters
+- [ ] The pipes of the table line up, and `npx awesome-lint` passes
 - [ ] There is a commit, release, or product update in the last 90 days
 - [ ] An open-source project has a license file, and its repository is at least 30 days old
 - [ ] No row in the table already does the same job
