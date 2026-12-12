@@ -885,9 +885,9 @@ Some tools let you connect an API key from an AI provider. You pick the model, a
 
 | Tool | Where your key works | Plan |
 |------|----------------------|------|
-| [Taskade Genesis](https://www.taskade.com/learn/account/byok) | Custom AI agents, Taskade EVE app builds and edits, and automation AI steps. Without a key, TSK-Auto picks a model for each request. Taskade still charges a step fee for Taskade EVE and automation steps that run on your key. | OpenAI, Anthropic and Google on Pro and up. OpenRouter, Fireworks, Groq, Mistral, DeepSeek and more on Business and up. |
-| [Smallwright](https://github.com/Mouhand-Kaddo/smallwright) | Native Android apps that the phone writes and builds | Free |
-| [DevIntern](https://github.com/getdevintern/devintern) | Ticket-to-PR runs on your machines with your own keys | Free tier |
+| [Taskade Genesis](https://www.taskade.com/learn/account/byok) | Your key runs custom AI agents, Taskade EVE app builds and automation AI steps, with a Taskade step fee for EVE and automation steps (without a key, TSK-Auto picks a model for each request). | OpenAI, Anthropic and Google on Pro and up. OpenRouter, Fireworks, Groq, Mistral, DeepSeek and more on Business and up. |
+| [Smallwright](https://github.com/Mouhand-Kaddo/smallwright) | Your key runs the model that writes and builds native Android apps on the phone. | Free |
+| [DevIntern](https://github.com/getdevintern/devintern) | Your keys run ticket-to-PR jobs on your own machines. | Free tier |
 
 ---
 
