@@ -589,6 +589,7 @@ The most popular MCP servers in 2026, ranked by community adoption.
 | [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Wires agents to a live Chrome over the DevTools Protocol | Official Google server. The standard answer to "the agent cannot see what it built". 62k+ stars. |
 | [Serena](https://github.com/oraios/serena) | Symbol-level code retrieval and editing | Semantic navigation for large codebases. 28k+ stars. |
 | [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | Indexes a codebase into a persistent knowledge graph | 158 languages, single binary. 49k+ stars. |
+| [500Toolbox](https://github.com/roxprojects043-crypto/500toolbox-cursor-plugin) | Hosted MCP server with 30 utility tools for coding agents | Free tier: 100 credits a month plus 200 welcome credits, then pay per successful call. No subscription. |
 
 > **See also:** [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) (92K+ ★) for the full community-curated MCP server directory.
 
