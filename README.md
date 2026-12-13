@@ -392,6 +392,7 @@ Modern terminals with AI built in.
 | [Warp](https://www.warp.dev/) | Free tier | Daily terminal use | AI-native terminal. Natural language commands, intelligent autocomplete. |
 | [GitHub Copilot CLI](https://docs.github.com/en/copilot/github-copilot-in-the-cli) | Subscription | GitHub users | Explain commands, generate shell scripts, translate between shells. |
 | [Amazon Q CLI](https://aws.amazon.com/q/developer/) | Free tier | AWS workflows | AI autocomplete for 500+ CLIs. Deep AWS integration. |
+| [Mobile SSH](https://mobile-ssh.github.io/) | Free; server/model costs separate | Phone-based SSH coding | Android SSH client that continues existing Claude Code and Codex conversations on your own servers, with agent reply controls, multiple terminal sessions, SFTP and tmux/Zellij managers. |
 
 ### Specialized CLI Tools
 
