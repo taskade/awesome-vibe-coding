@@ -513,9 +513,9 @@ Generate UI components, not entire applications.
 | [Locofy](https://www.locofy.ai/) | Free tier | Design-to-code | Convert Figma to React, Vue, or HTML. |
 | [Builder.io](https://www.builder.io/) | Free tier | Headless CMS | AI-powered visual editor with code export. |
 | [Effect Atlas](https://effectatlas.com) | Free | Web motion effects | Free library of 50+ web motion effects in plain HTML/CSS/JS, each with AI-readable notes for coding agents. |
+| [Silt](https://silt.app/) | Free tier | Design engineers | Design on your live React app: Claude Code, Codex or Cursor edit your running Next.js or Vite code on a canvas, and each change opens as a GitHub pull request with before and after screenshots. |
 
 ---
-| [Silt](https://silt.app/) | Free tier | Design engineers | Design on your live React app: Claude Code, Codex or Cursor edit your running Next.js or Vite code on a canvas, and each change opens as a GitHub pull request with before and after screenshots. |
 
 ## AI Database & Backend Tools
 
