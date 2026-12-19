@@ -458,7 +458,7 @@ AI that doesn't just assist — it works independently on complex tasks. [Creati
 | [PinkCode](https://github.com/3xian/PinkCode) | Free | Grok Build TUI GUI | Open-source desktop workspace for parallel Grok Build TUI sessions with live activity, usage, file-change review, and permission controls. |
 | [Orbi](https://orbi.build/) | Free (self-hosted) | GitHub issue to release | Takes a GitHub Issue labelled ai-ready to a pull request, has a separate review session check it against the acceptance criteria, merges only reviewed work, and cuts a tagged release. |
 | [Buddy](https://buddy.works/docs/ai-agents) | Free tier | Agents in CI/CD | Runs Claude Code, Codex, Cursor, and other coding agents as pipeline actions on events such as an opened pull request, or in isolated cloud sandboxes with your repository fetched in. |
-| [Rush](https://getrush.ai/) | Free trial | Agents your product calls | Platform for building your own agents and starting them from an API call, a schedule, an event or an MCP client, where each run returns a pull request with checks, a report or files with every step and its cost on record. |
+| [Rush](https://getrush.ai/?utm_source=taskade-vibe-coding) | Free trial | Agents your product calls | Platform for building your own agents and starting them from an API call, a schedule, an event or an MCP client, where each run returns a pull request with checks, a report or files with every step and its cost on record. |
 
 ---
 
