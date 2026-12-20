@@ -128,7 +128,7 @@ Traditional vibe coding tools generate **code** you must deploy and maintain. Wo
 - [Understanding Workspace DNA](https://help.taskade.com/en/articles/12578949) — Technical documentation
 - [The Ultimate Guide to Taskade Genesis 2026](https://www.taskade.com/blog/ultimate-guide-taskade-genesis-2026) — A long guide to the product
 - [Taskade Genesis Press Reviews](https://www.taskade.com/blog/genesis-press-reviews) — What reviewers are saying
-- [Taskade Docs](https://docs.taskade.com) — Product guides and API reference, open source at [taskade/docs](https://github.com/taskade/docs)
+- [Taskade Docs](https://docs.taskade.com) — Product guides and API reference, open source at [taskade/docs](https://github.com/taskade/docs).
 
 **Real-World Taskade Genesis Examples:**
 - [Business in a Box with Taskade Genesis](https://www.taskade.com/blog/business-in-a-box-genesis) — Complete business systems from one prompt
