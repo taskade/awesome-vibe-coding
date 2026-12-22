@@ -1175,6 +1175,7 @@ Where to learn, share, and get help.
 | [Vibehackers](https://vibehackers.io/) | Web | Community for vibe coding enthusiasts. |
 | [Indie Hackers](https://www.indiehackers.com/) | Web | Founders using AI to build products. |
 | [Product Hunt](https://www.producthunt.com/topics/artificial-intelligence) | Web | Discover new AI tools daily. |
+| [AfterPrompt](https://afterpromptapp.com/) | Web | Members post what they built with AI next to the prompt and tools behind it, so others can copy what worked. |
 
 ---
 
