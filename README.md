@@ -623,7 +623,7 @@ Tools that give AI agents persistent memory and context.
 | [Zep](https://github.com/getzep/zep) | Memory store | Long-term memory for AI assistants. Fast retrieval and summarization. |
 | [Mnemoverse](https://github.com/mnemoverse/mcp-memory-server) | Memory layer | Hosted long-term memory for coding agents over MCP, shared across Claude Code, Cursor, VS Code and Codex; rating a recalled memory as helpful or misleading re-ranks what comes back next. |
 | [Astrolabio](https://glplabs.eu/en/astrolabio/) | Project notebook for coding agents | Native Mac menu bar app that keeps one plain-text notebook per project, with status, decisions, rules and to-dos, which Claude Code, Codex, Cursor and Antigravity read at the start of each session and update when they finish. |
-| [FewerOC](https://github.com/DanielStrandt/FewerOC) | Context compression plugin | Free (proprietary freeware, not open source) OpenCode V2 plugin that deterministically trims redundant old tool results — logs, superseded reads, bulky JSON — before each model request, keeps digest-verified recovery handles so handle-bearing omissions can be restored on demand, and measured 39.3% pooled token savings in a 2,240-episode live A/B on v1.5.1 (per-model 29.2%–42.1%; not rerun on v1.5.6). |
+| [FewerOC](https://github.com/DanielStrandt/FewerOC) | Context compression plugin | Free (proprietary freeware, not open source) OpenCode V2 plugin that deterministically trims redundant old tool results — logs, superseded reads, bulky JSON — before each model request, keeps digest-verified recovery handles so handle-bearing omissions can be restored on demand, and measured 39.3% pooled token savings in a 2,240-episode live A/B on v1.5.1 (per-model 29.2%–42.1%; not rerun on v1.5.5). |
 
 ---
 
