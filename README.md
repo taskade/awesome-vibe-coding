@@ -941,6 +941,7 @@ The most common objection to vibe coding is "the app demos well and ships insecu
 | [SupaLens](https://supalens.qthink.ai) | Free tier | Testing Supabase RLS policies | Simulates which sample rows each user can read or change under AI-generated policies. |
 | [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) | Free (Apache-2.0) | Checking agent and MCP server code before it ships | Deterministic local static analysis across nine agent SDKs and seven languages that flags reliability and security misconfigurations such as missing timeouts, unbounded retries and unvalidated tool inputs, reports them as human output, JSON or SARIF, and applies the suggested fixes as targeted edits. |
 | [RedSight](https://www.redsight.app/security-mcp-server) | Free scan; paid plans from $49/mo | Scanning the deployed app from your coding agent | A remote MCP server (`https://www.redsight.app/mcp`) that lets Claude Code, Cursor or VS Code run an attacker-style scan of the live app (open Supabase tables, leaked keys, missing auth, injection, exposed files) and get each finding with a fix to apply, then scan again to confirm. |
+| [Skarn](https://getskarn.com/install/) | Free tier; paid tiers | Checking what past AI coding sessions exposed | Reads the session logs that Claude Code, Codex CLI, Gemini CLI and other coding assistants keep on your machine and reports leaked credentials and prompt-injection-to-exfiltration chains, with detected credentials redacted. |
 
 ---
 
