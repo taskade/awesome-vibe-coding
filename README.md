@@ -571,6 +571,7 @@ The [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) is an open 
 | [Taskade MCP](https://github.com/taskade/mcp) | Tooling | Official open-source MCP server. The hosted server at `https://www.taskade.com/mcp` signs you in with OAuth. The local package (`npx -y @taskade/mcp-server`) forwards to the hosted server. Both work on every plan, Free included. Each plan sets a daily number of MCP calls for each person, and Free gets 100. The `--legacy` flag serves the version 0.2 tools. The hosted server connects Claude, Cursor, and other agents to a Taskade workspace. There, they edit projects and agents, create automations, copy App Kits, and send app requests to Taskade EVE. Pair it with [Taskade Skills](https://github.com/taskade/skills). |
 | [Connect Claude & Cursor via MCP](https://www.taskade.com/blog/connect-claude-cursor-mcp) | Guide | Point Claude Desktop or Cursor at the hosted Taskade MCP server and edit a live Taskade Genesis app. |
 | [FastMCP](https://github.com/PrefectHQ/fastmcp) | Framework | The fastest way to build MCP servers. Pythonic API that makes agent-friendly tools easy. From the creator of Prefect. |
+| [Taskade CLI](https://github.com/taskade/cli) | Tool | `npx @taskade/cli plug` connects Claude Code, Codex, Grok Build (formerly Cursor) or VS Code to the hosted Taskade MCP server, and `npx @taskade/cli doctor` checks why a connection fails. |
 
 ### MCP Server Collections
 
