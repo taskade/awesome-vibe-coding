@@ -645,6 +645,7 @@ Skills are reusable, versioned instruction packages (a `SKILL.md` file plus opti
 | [Sendbird Client Plugin](https://github.com/sendbird/sendbird-client-plugin) | Plugin + skills | 18 Apache-2.0 skills for Claude Code and Codex that add Sendbird Chat, UIKit, and Calls to iOS, Android, React, and React Native apps from Sendbird documentation and the SDK installed in the project, with a Sendbird account and App ID. |
 | [Mint Three.js Skills](https://github.com/mintdotgg/mint-threejs-skills) | Collection | Eight MIT-licensed skills that guide a coding agent through Three.js and WebGL apps and games, from scene design and gameplay to profiling and release QA, with an optional Playwright visual QA harness. |
 | [MicroKit UI](https://github.com/henriquegpb/microkit) | Skill + registry | MIT-licensed skill that audits a React interface for missing interaction feedback, such as async buttons with no pending state or destructive actions with no safeguard, and installs matching accessible components from its shadcn registry. |
+| [free-llm-apis](https://www.skills.sh/mnfst/awesome-free-llm-apis/free-llm-apis) | Skill | Skill that helps a user select an LLM provider with a permanent free tier and configure its API key. |
 
 ---
 
