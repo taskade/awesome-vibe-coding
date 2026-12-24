@@ -626,6 +626,7 @@ Tools that give AI agents persistent memory and context.
 | [Zep](https://github.com/getzep/zep) | Memory store | Long-term memory for AI assistants. Fast retrieval and summarization. |
 | [Mnemoverse](https://github.com/mnemoverse/mcp-memory-server) | Memory layer | Hosted long-term memory for coding agents over MCP, shared across Claude Code, Cursor, VS Code and Codex; rating a recalled memory as helpful or misleading re-ranks what comes back next. |
 | [Astrolabio](https://glplabs.eu/en/astrolabio/) | Project notebook for coding agents | Native Mac menu bar app that keeps one plain-text notebook per project, with status, decisions, rules and to-dos, which Claude Code, Codex, Cursor and Antigravity read at the start of each session and update when they finish. |
+| [ClickHouse Loom](https://github.com/ClickHouse/loom) | Memory linked to code | Open-source, self-hosted MCP server that a team's coding agents share for memory, a code index, document search, decisions and run history; a lesson that names a function stays linked to it and is flagged when that code changes. |
 
 ---
 
