@@ -1084,6 +1084,7 @@ High-signal Hacker News threads where practitioners share real-world vibe coding
 | [Will Vibe Coding Kill SaaS?](https://www.taskade.com/blog/will-vibe-coding-kill-saas) | Taskade | Analysis of vibe coding's impact on the software industry. |
 | [What is Agentic Engineering?](https://www.taskade.com/blog/what-is-agentic-engineering) | Taskade | The emerging discipline of engineering with autonomous agents. |
 | [TDD with AI: 10 of 11 Runs Failed a Test on a Case the Prompt Left Open](https://ddsboston.com/pages/dva-tdd-with-ai-tests-before-prompts-masterclass) | Robert McCullock | Free class with real run results on writing the tests before you prompt. |
+| [Best AI MCP Tools in 2026](https://aiworkflows.tools/blog/best-ai-mcp-tools-2026) | AI Workflows | Compares 12 MCP clients, automation platforms, servers and gateways by price, transport and token cost, and gives three example stacks. |
 
 ### Tutorials
 
