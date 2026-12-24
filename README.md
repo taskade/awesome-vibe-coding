@@ -962,6 +962,7 @@ Master the art of talking to AI. [AI Prompt Engineering Guide →](https://www.t
 | [Promptbase](https://promptbase.com/) | Marketplace | Buy and sell proven prompts. |
 | [FlowGPT](https://flowgpt.com/) | Free | Community prompt sharing. |
 | [Dust](https://dust.tt/) | Free tier | Build prompt chains and workflows. |
+| [DSH Explore](https://dshapp.ai/plugin) | Free public previews | Try a working example and use Remix in DeepSeek Harness to draft a prompt that credits the original creator. |
 
 ---
 
