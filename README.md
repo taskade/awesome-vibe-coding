@@ -14,7 +14,7 @@
 
 **350+ tools and resources · Updated 2026-12-08 · CC BY 4.0**
 
-**Official:** [Taskade](https://www.taskade.com) · [Build an app](https://www.taskade.com/create) · [GitHub org](https://github.com/taskade) · [Agent skill](https://www.taskade.com/SKILL.md) · [MCP server](https://github.com/taskade/mcp) · [What is vibe coding?](https://www.taskade.com/blog/what-is-vibe-coding)
+**Official:** [Taskade](https://www.taskade.com) · [Build an app](https://www.taskade.com/create) · [GitHub org](https://github.com/taskade) · [Agent skill](https://www.taskade.com/SKILL.md) · [MCP server](https://github.com/taskade/mcp) · [CLI](https://github.com/taskade/cli) · [Docs](https://docs.taskade.com) · [What is vibe coding?](https://www.taskade.com/blog/what-is-vibe-coding)
 
 Vibe coding means that you describe software in plain English and AI builds it. [Andrej Karpathy](https://twitter.com/karpathy/status/1886192184808149383) coined the term for a way of building where you "fully give in to the vibes, embrace exponentials, and forget that the code even exists."
 
@@ -128,10 +128,11 @@ Traditional vibe coding tools generate **code** you must deploy and maintain. Wo
 - [Understanding Workspace DNA](https://help.taskade.com/en/articles/12578949) — Technical documentation
 - [The Ultimate Guide to Taskade Genesis 2026](https://www.taskade.com/blog/ultimate-guide-taskade-genesis-2026) — A long guide to the product
 - [Taskade Genesis Press Reviews](https://www.taskade.com/blog/genesis-press-reviews) — What reviewers are saying
+- [Taskade Docs](https://docs.taskade.com) — Product guides and API reference, open source at [taskade/docs](https://github.com/taskade/docs).
 
 **Real-World Taskade Genesis Examples:**
 - [Business in a Box with Taskade Genesis](https://www.taskade.com/blog/business-in-a-box-genesis) — Complete business systems from one prompt
-- [Taskade Genesis Analytics, Domains & Security](https://www.taskade.com/blog/genesis-analytics-domains-security) — App analytics (Business and up), custom domains (Pro and up), and access controls
+- [Taskade Genesis Analytics, Domains & Security](https://www.taskade.com/blog/genesis-analytics-domains-security) — App analytics (Business and up), custom domains (Starter and up), and access controls
 - [Taskade Genesis Workspace Intelligence](https://www.taskade.com/blog/genesis-workspace-intelligence) — How apps learn from your data
 - [5 Taskade Genesis Apps in 10 Minutes](https://www.taskade.com/blog/5-genesis-apps-10-minutes) — Rapid development showcase
 - [Anatomy of a Taskade Genesis App](https://www.taskade.com/blog/anatomy-of-genesis-app) — How a Taskade Genesis app is structured
@@ -227,7 +228,7 @@ What ships when you press deploy? [Learn more →](https://www.taskade.com/blog/
 └─────────────────────────────────────────────────────────────────────┘
 ```
 
-Custom domains and password protection need Pro and up. App analytics needs Business and up. Stripe and other premium integrations need a paid plan. AI Teams need Pro and up.
+Custom domains need Starter and up. Password protection needs Pro and up. App analytics needs Business and up. Stripe and other premium integrations need a paid plan. AI Teams need Pro and up.
 
 ---
 
@@ -261,7 +262,7 @@ Build apps without writing or managing code. Your prompts become live applicatio
 
 | Tool | Pricing | Best For | Why It's Awesome |
 |------|---------|----------|------------------|
-| 🔥 [Taskade Genesis](https://www.taskade.com/create) | Free tier | Client portals, CRMs, internal tools | Taskade Genesis is an AI app builder. One prompt builds a live, hosted app with projects for data, AI agents, automations, and an app interface. Taskade EVE changes the app when you ask. Client sign-in works on every plan. Custom domains and code export to GitHub need Pro and up. Clone App Kits from Taskade App Factory. Coding agents send app requests to Taskade EVE through the hosted [Taskade MCP](https://github.com/taskade/mcp) server (every plan) with [Taskade Skills](https://github.com/taskade/skills). [Capabilities and plans →](https://www.taskade.com/learn/genesis/overview) · [Launch post →](https://www.taskade.com/blog/introducing-taskade-genesis) |
+| 🔥 [Taskade Genesis](https://www.taskade.com/create) | Free tier | Client portals, CRMs, internal tools | Taskade Genesis is an AI app builder. One prompt builds a live, hosted app with projects for data, AI agents, automations, and an app interface. Taskade EVE changes the app when you ask. Client sign-in works on every plan. Custom domains need Starter and up. Code export to GitHub needs Pro and up. Clone App Kits from Taskade App Factory. Coding agents send app requests to Taskade EVE through the hosted [Taskade MCP](https://github.com/taskade/mcp) server (every plan) with [Taskade Skills](https://github.com/taskade/skills). [Capabilities and plans →](https://www.taskade.com/learn/genesis/overview) · [Launch post →](https://www.taskade.com/blog/introducing-taskade-genesis) |
 | [Glide](https://www.glideapps.com/) | Free tier | Mobile apps | Turn spreadsheets into polished mobile apps. Great for internal tools. [Compare to Taskade Genesis →](https://www.taskade.com/blog/taskade-genesis-vs-glide) |
 | [Softr](https://www.softr.io/) | Free tier | Client portals | Build apps from Airtable or Google Sheets. Strong on permissions. [Compare to Taskade Genesis →](https://www.taskade.com/blog/taskade-genesis-vs-softr) |
 | [Adalo](https://www.adalo.com/) | Free tier | Native mobile | Drag-and-drop with AI assistance. Publishes to app stores. |
@@ -483,7 +484,7 @@ Generate websites from descriptions, not wireframes. [Best AI website generators
 
 | Tool | Pricing | Best For | Why It's Awesome |
 |------|---------|----------|------------------|
-| [Taskade AI Websites](https://www.taskade.com/ai/websites) | Free tier | Functional sites | Websites that Taskade EVE builds, with forms and full workspace integration. Every app gets its own URL with SSL, and a custom domain on Pro and up. Embed AI agents trained on your data. Mobile-responsive by default. |
+| [Taskade AI Websites](https://www.taskade.com/ai/websites) | Free tier | Functional sites | Websites that Taskade EVE builds, with forms and full workspace integration. Every app gets its own URL with SSL, and a custom domain on Starter and up. Embed AI agents trained on your data. Mobile-responsive by default. |
 | [Webflow](https://webflow.com) | Free tier | Design control | Visual builder with AI content. Professional-grade output. [Compare to Taskade Genesis →](https://www.taskade.com/blog/taskade-genesis-vs-webflow) |
 | [Framer](https://www.framer.com/) | Free tier | Animations | Sites with complex interactions. AI layout suggestions. [Taskade Genesis Alternative →](https://www.taskade.com/compare/free-framer-alternative) |
 | [Durable](https://durable.com/) | Paid | Small business | Generate a complete business website in 30 seconds. [Taskade Genesis Alternative →](https://www.taskade.com/compare/free-durable-alternative) |
@@ -872,12 +873,22 @@ How builders are monetizing vibe-coded apps in 2026.
 | Revenue Model | How It Works | Taskade Genesis Fit |
 |---------------|-------------|-------------|
 | **Micro-SaaS** | Build niche tools (invoice generators, booking systems) and charge monthly | One prompt builds the app. Connect Stripe to take payments (a premium integration on paid plans). |
-| **Agency / Freelance** | Build client apps with AI tools and charge for each project | Clone App Kits from Taskade App Factory, customize per client, deploy on a custom domain (Pro and up) |
+| **Agency / Freelance** | Build client apps with AI tools and charge for each project | Clone App Kits from Taskade App Factory, customize per client, deploy on a custom domain (Starter and up) |
 | **Templates & App Kits** | Sell pre-built app templates on marketplaces | Publish an App Kit to Taskade App Factory, set **Let others clone** to **Paid**, and enter a price |
 | **Internal Tools** | Replace expensive enterprise software with custom-built alternatives | Workspace DNA means apps connect to the data already in your workspace |
 | **AI Agent Services** | Deploy trained agents as standalone products | Train on client data. A password on the shared agent needs Pro and up. Embed the agent on a website. |
 
-> **Getting started:** [Build your first app](https://www.taskade.com/create) → Clone an [App Kit from Taskade App Factory](https://www.taskade.com/apps) → Customize → Deploy on your own domain (Pro and up) → Accept payments through Stripe (paid plans).
+> **Getting started:** [Build your first app](https://www.taskade.com/create) → Clone an [App Kit from Taskade App Factory](https://www.taskade.com/apps) → Customize → Deploy on your own domain (Starter and up) → Accept payments through Stripe (paid plans).
+
+### Bring Your Own Key (BYOK)
+
+Some tools let you connect an API key from an AI provider. You pick the model, and the provider bills the model use.
+
+| Tool | Where your key works | Plan |
+|------|----------------------|------|
+| [Taskade Genesis](https://www.taskade.com/learn/account/byok) | Your key runs custom AI agents, Taskade EVE app builds and automation AI steps, with a Taskade step fee for EVE and automation steps (without a key, TSK-Auto picks a model for each request). | OpenAI, Anthropic and Google on Pro and up. OpenRouter, Fireworks, Groq, Mistral, DeepSeek and more on Business and up. |
+| [Smallwright](https://github.com/Mouhand-Kaddo/smallwright) | Your key runs the model that writes and builds native Android apps on the phone. | Free |
+| [DevIntern](https://github.com/getdevintern/devintern) | Your keys run ticket-to-PR jobs on your own machines. | Free tier |
 
 ---
 
@@ -1129,6 +1140,7 @@ Channels that teach vibe coding.
 | *AI-Assisted Programming* | Tom Taulli | Practical guide to coding with AI. |
 | *Prompt Engineering for Developers* | Various | O'Reilly coverage of prompt techniques. |
 | [*Vibe Coding with Confidence*](https://zalt.me/guides/vibe-coding) | Mahmoud Zalt | Web handbook on shipping AI-built apps beyond the demo: plan, build, debug, harden, ship, operate, scale. |
+| [Web Fundamentals for Vibe Coders](https://programmingvalley.com/book/web-fundamentals-for-vibe-coders/) | Amr Abdelkarem | Free 156-page guide to web fundamentals with 50 diagrams, tested code examples, and practical exercises for AI-assisted developers. |
 
 ---
 
@@ -1443,6 +1455,7 @@ The vocabulary every non-technical builder should know before shipping an AI-gen
 | **Context Rot** | The gradual decline in an AI's output quality as a chat or codebase outgrows its context window, causing it to forget earlier decisions, contradict itself, or reintroduce bugs you already fixed. |
 | **The Vibe Coding Gap** | The distance between an AI-generated app that demos beautifully and one that's actually production-ready — the security, error handling, edge cases, and maintenance the prompt-to-app moment leaves unfinished. |
 | **One-Shot vs Iterative Generation** | Two ways to build with AI: one-shot produces a whole app from a single prompt (fast but rigid), while iterative generation refines it through back-and-forth (slower but easier to steer and correct). |
+| **BYOK (Bring Your Own Key)** | You connect your own API key from an AI provider, and the provider bills the model use. Some tools still charge their own fee for each AI step. In Taskade, BYOK is on Pro and up, with more providers on Business and up. [Guide →](https://www.taskade.com/learn/account/byok) |
 
 ---
 
