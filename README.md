@@ -1079,6 +1079,7 @@ High-signal Hacker News threads where practitioners share real-world vibe coding
 | [Vibe Coding vs No-Code vs Low-Code](https://www.taskade.com/blog/vibe-coding-vs-no-code-vs-low-code) | Taskade | The key differences and when to use each approach. |
 | [Will Vibe Coding Kill SaaS?](https://www.taskade.com/blog/will-vibe-coding-kill-saas) | Taskade | Analysis of vibe coding's impact on the software industry. |
 | [What is Agentic Engineering?](https://www.taskade.com/blog/what-is-agentic-engineering) | Taskade | The emerging discipline of engineering with autonomous agents. |
+| [TDD with AI: 10 of 11 Runs Failed a Test on a Case the Prompt Left Open](https://ddsboston.com/pages/dva-tdd-with-ai-tests-before-prompts-masterclass) | Robert McCullock | Free class with real run results on writing the tests before you prompt. |
 
 ### Tutorials
 
