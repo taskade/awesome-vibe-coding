@@ -939,6 +939,7 @@ The most common objection to vibe coding is "the app demos well and ships insecu
 | [BlackAudit](https://blackaudit.app) | Free preview; $99 one-time audit, $39/mo Watch | AI-built and hand-written web apps before real users | Reads public content in a free preview, then, after you prove that you own the site, runs live checks for one user reading another's records, open Supabase or Firebase data, unprotected API routes and injection, each finding with evidence and a fix prompt for your coding agent. |
 | [VladZ.ai Launch Readiness Check](https://www.vladz.ai/check) | Free live check; paid fix kits | Vibe-coded and Next.js apps before launch | Scans a deployed URL for privacy, security, usability, search and marketing problems, such as missing security headers, pages that are blank without JavaScript, trackers that run before consent and broken social previews. |
 | [SupaLens](https://supalens.qthink.ai) | Free tier | Testing Supabase RLS policies | Simulates which sample rows each user can read or change under AI-generated policies. |
+| [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) | Free (Apache-2.0) | Checking agent and MCP server code before it ships | Deterministic local static analysis across nine agent SDKs and seven languages that flags reliability and security misconfigurations such as missing timeouts, unbounded retries and unvalidated tool inputs, reports them as human output, JSON or SARIF, and applies the suggested fixes as targeted edits. |
 
 ---
 
