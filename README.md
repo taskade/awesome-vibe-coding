@@ -439,6 +439,7 @@ Run many coding agents in parallel and keep them coordinated.
 | [agent-manager](https://github.com/wainmann/agent-manager) | Free | Terminal agents on SSH hosts | Local terminal app that runs Claude Code, Codex, OpenCode, Cursor CLI, Kiro CLI and 9 more coding CLIs side by side, each in its own tmux session with live status, locally or on SSH hosts. |
 | [Codealong](https://github.com/codealong/codealong) | Free | Agents you already run | Open-source desktop app that tracks every Claude Code, Codex, OpenCode, Antigravity, and Cursor session already running on your machine by repo, worktree, and PR, with approvals from the MacBook notch, automated draft PR reviews, and multi-machine sync. |
 | [kwant](https://github.com/alexsergivan/kwant) | Open source | Self-hosted team of bots | Self-hosted team of AI bots in one Rust binary (AGPL-3.0, SQLite) where bots hand work over with @mentions, a task only counts as Verified once its check command exits 0, and risky steps wait for approval, including from Telegram. |
+| [Coppice](https://github.com/fertile-org/coppice) | Free | Approving plans and diffs | Open-source (Apache 2.0) local desktop app that runs Claude Code, Codex, Cursor and other agent CLIs on one board, where a PM agent writes a plan and clickable UI mockups for you to approve before anything is built, and you comment on the diff line by line in the app. |
 
 ---
 
