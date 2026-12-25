@@ -738,6 +738,7 @@ Files and templates that help AI understand your codebase.
 | [Taskade Developer Docs](https://www.taskade.com/docs) | Docs | Official API, MCP, and Taskade Genesis developer documentation. |
 | [agent-provider-configs](https://github.com/henrikdukefoss/agent-provider-configs) | Docs | Copy-paste base URL, key and model configs for 31 coding agents on any OpenAI- or Anthropic-compatible provider. |
 | [Safe Vibe Coding Kit](https://github.com/berkantshn/safe-vibe-coding-kit) | Template | Free, MIT-licensed CLAUDE.md rules and slash commands for non-developers on Claude Code, with a gitleaks scan before every commit and approval before force push or deletions. |
+| [Vektor Agent Kits](https://github.com/rodrix91/rodrix-agent-kits) | Collection | Developers using Cursor, Claude Code or Codex | Free, MIT-licensed bilingual (English/Spanish) Cursor rules, CLAUDE.md and AGENTS.md templates for AI coding agents, each checked against the official docs. |
 
 ### Prompt Templates
 
