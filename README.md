@@ -596,6 +596,7 @@ The most popular MCP servers in 2026, ranked by community adoption.
 | [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | Indexes a codebase into a persistent knowledge graph | 158 languages, single binary. 49k+ stars. |
 
 > **See also:** [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) (92K+ ★) for the full community-curated MCP server directory.
+| **[Sculta Cloud MCP](https://sculta.org/guides/sculta-mcp-setup/)** | Generate watertight 3D CAD models (STL/STEP/3MF/GLB) and PBR sculpts via Streamable HTTP (`https://sculta.org/mcp`) |
 
 ### MCP Design Principles
 
