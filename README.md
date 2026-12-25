@@ -412,6 +412,7 @@ Tools for specific coding workflows.
 | [claude-bulkhead](https://github.com/dooly6276/claude-bulkhead) | Free | Running several agent sessions on one machine | PreToolUse hooks that block destructive agent commands such as rm -rf on an empty variable, pkill of other sessions, and git add -A of another session's edits, and tell the agent the safe command instead. |
 | [BrewPage](https://brewpage.app) | Free | Publishing from coding agents | Remote MCP server, Claude Code plugin and one-call HTTP API that turn an agent's HTML, Markdown or files into a temporary public HTTPS link, with no signup or API key. |
 | [UI Verify](https://uiverify.ai) | Free tier | Agents that edit UI | Visual testing for coding agents that shows Claude Code, Cursor or Codex a before and after of every screen its change touched, from your Storybook, Playwright or Vitest tests. |
+| [9RouterX](https://github.com/yanstd888/9routerx) | Free (MIT) | Multi-provider LLM routing | Self-hosted LLM gateway and token saver in a single Go binary. Routes Claude Code, Cursor, Codex, and Cline across 416 provider entries (248 free models) with automatic failover, reversible context compaction, and per-key budgets. |
 | [claim-check](https://github.com/Balance0014/claude-code-claim-check) | Free | Verifying agent claims | Claude Code Stop hook that checks the agent's closing claims against the commands that ran in the session and sends the agent back to run the check when the proof is missing. |
 
 ---
