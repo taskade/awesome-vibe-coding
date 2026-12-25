@@ -441,6 +441,7 @@ Run many coding agents in parallel and keep them coordinated.
 | [kwant](https://github.com/alexsergivan/kwant) | Open source | Self-hosted team of bots | Self-hosted team of AI bots in one Rust binary (AGPL-3.0, SQLite) where bots hand work over with @mentions, a task only counts as Verified once its check command exits 0, and risky steps wait for approval, including from Telegram. |
 
 ---
+| [Alook](https://alook.ai/multiplayer-ai) | Free / Paid | Multi-agent team rooms | Apache-2.0 team chat workspace for local Claude Code, Codex, OpenCode & Cursor CLI agents via `@alook/daemon`, plus free no-login [OpenCode](https://alook.ai/tools/opencode-config-generator) & [Codex](https://alook.ai/tools/codex-config-generator) config builders. |
 
 ## AI Agents & Autonomous Coding
 
