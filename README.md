@@ -313,6 +313,7 @@ Generate code you can own, modify, and deploy anywhere.
 | [Metain](https://metain.dev) | Free tier | Roblox developers | Purpose-built for Roblox Studio. Generates Luau scripts, UI, and animations from natural-language prompts. Browser chat syncs live into Roblox Studio via an open-source plugin. |
 | [Smallwright](https://github.com/Mouhand-Kaddo/smallwright) | Free | Native Android apps | Describe an app in a chat and the phone writes, compiles, signs and installs a native Java/XML Android app, using a model paid for with your own key. |
 | [NoCoder](https://nocoder.codes) | Free tier | Non-technical founders | Builds full-stack web apps from a description, then runs the build and clicks through the app in its own browser before it reports done. |
+| [Founden](https://founden.ai) | Free preview; $9 first month Pro ($29/mo) or $19 once | Solo founders & AI-coder teams | Builds and hosts full-stack apps with auth, Postgres, Stripe, and custom-domain email, plus a Mac app that runs on your own Claude Code or Codex plan. |
 
 ---
 
