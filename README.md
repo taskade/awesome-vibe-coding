@@ -384,6 +384,7 @@ Full-featured coding agents that work from the command line.
 | [Goose](https://github.com/aaif-goose/goose) | Free | Extensibility | Open-source AI developer agent (53k+ stars). Plugin system for custom tools. |
 | [Caliber](https://github.com/caliber-ai-org/ai-setup) | Free | Config generation | Fingerprints projects and generates/syncs AI agent configs (CLAUDE.md, .cursor/rules/, AGENTS.md). Scores quality, auto-refreshes. |
 | [OMK](https://github.com/dmae97/omk) | Free | Multi-agent terminal coding | An open-source TypeScript multi-agent coding CLI that lets users switch models mid-session and optionally require a user-defined check to pass before completing a goal. |
+| [AndCode](https://github.com/yuga-hashimoto/and-code) | Free | Mobile coding on Android | Open-source native Android client that runs OpenCode, Claude Code, Codex, and Antigravity locally in an embedded Linux runtime (no root or Termux) or remotely. |
 
 ### AI-Enhanced Terminals
 
