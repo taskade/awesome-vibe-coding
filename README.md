@@ -738,6 +738,7 @@ Files and templates that help AI understand your codebase.
 | [Taskade Developer Docs](https://www.taskade.com/docs) | Docs | Official API, MCP, and Taskade Genesis developer documentation. |
 | [agent-provider-configs](https://github.com/henrikdukefoss/agent-provider-configs) | Docs | Copy-paste base URL, key and model configs for 31 coding agents on any OpenAI- or Anthropic-compatible provider. |
 | [Safe Vibe Coding Kit](https://github.com/berkantshn/safe-vibe-coding-kit) | Template | Free, MIT-licensed CLAUDE.md rules and slash commands for non-developers on Claude Code, with a gitleaks scan before every commit and approval before force push or deletions. |
+| [Heli Claude Code setup](https://github.com/Solentica/heli-examples/tree/main/heli-claude-code-setup) | Setup scripts | Shell scripts and an example env file that point the Claude Code CLI at an Anthropic-compatible endpoint and check the Messages request. |
 
 ### Prompt Templates
 
