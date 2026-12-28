@@ -1106,6 +1106,7 @@ High-signal Hacker News threads where practitioners share real-world vibe coding
 | [Create an app from a prompt](https://www.taskade.com/create) | Beginner | The live Taskade Genesis builder — one prompt to a running app. |
 | [Learn Magic](https://learnmagic.ai) | Beginner | Free beginner guide to Claude Code for people who have never coded, with a no-sign-up demo, short guides and copy-in build prompts. |
 | [Claude: From Beginner to Advanced in 100 Lessons](https://github.com/lsszz2100/Claude_100) | All levels | Free 100-chapter Korean handbook for Claude Code covering CLAUDE.md, MCP, Skills, Hooks, subagents and deployment. |
+| [Best MCP servers for Claude Code](https://socketlist.com/guides/best-mcp-servers-for-claude-code/) | Intermediate | Guide to 13 MCP servers worth adding to Claude Code, grouped by job, each with its claude mcp add command. |
 
 ### YouTube & Video Tutorials
 
