@@ -439,6 +439,7 @@ Run many coding agents in parallel and keep them coordinated.
 | [agent-manager](https://github.com/wainmann/agent-manager) | Free | Terminal agents on SSH hosts | Local terminal app that runs Claude Code, Codex, OpenCode, Cursor CLI, Kiro CLI and 9 more coding CLIs side by side, each in its own tmux session with live status, locally or on SSH hosts. |
 | [Codealong](https://github.com/codealong/codealong) | Free | Agents you already run | Open-source desktop app that tracks every Claude Code, Codex, OpenCode, Antigravity, and Cursor session already running on your machine by repo, worktree, and PR, with approvals from the MacBook notch, automated draft PR reviews, and multi-machine sync. |
 | [kwant](https://github.com/alexsergivan/kwant) | Open source | Self-hosted team of bots | Self-hosted team of AI bots in one Rust binary (AGPL-3.0, SQLite) where bots hand work over with @mentions, a task only counts as Verified once its check command exits 0, and risky steps wait for approval, including from Telegram. |
+| [ZHITONG Desktop Panel](https://zhitong.xingyuzhitong.com/en/) | Freemium | Parallel coding threads | Closed-source desktop app for macOS and Windows that runs Claude Code, Codex, and Gemini side by side in isolated project threads with dedicated terminals and persistent workspace context. |
 
 ---
 
@@ -651,6 +652,7 @@ Skills are reusable, versioned instruction packages (a `SKILL.md` file plus opti
 | [Mint Three.js Skills](https://github.com/mintdotgg/mint-threejs-skills) | Collection | Eight MIT-licensed skills that guide a coding agent through Three.js and WebGL apps and games, from scene design and gameplay to profiling and release QA, with an optional Playwright visual QA harness. |
 | [MicroKit UI](https://github.com/henriquegpb/microkit) | Skill + registry | MIT-licensed skill that audits a React interface for missing interaction feedback, such as async buttons with no pending state or destructive actions with no safeguard, and installs matching accessible components from its shadcn registry. |
 | [free-llm-apis](https://www.skills.sh/mnfst/awesome-free-llm-apis/free-llm-apis) | Skill | Skill that helps a user select an LLM provider with a permanent free tier and configure its API key. |
+| [Content Distributor by ZHITONG](https://github.com/HUHANWEN09/zhitong-agent-plugins) | Plugin + MCP + skills | Official `SKILL.md`, hosted Streamable HTTP MCP server (`https://app.xingyuzhitong.com/api/agent/mcp`), and CLI for Claude Code, Codex, Cursor, and Devin Desktop to create human-confirmed drafts and distribute videos across up to 14 social platforms via official APIs. |
 
 ---
 
