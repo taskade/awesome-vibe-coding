@@ -651,6 +651,7 @@ Skills are reusable, versioned instruction packages (a `SKILL.md` file plus opti
 | [Mint Three.js Skills](https://github.com/mintdotgg/mint-threejs-skills) | Collection | Eight MIT-licensed skills that guide a coding agent through Three.js and WebGL apps and games, from scene design and gameplay to profiling and release QA, with an optional Playwright visual QA harness. |
 | [MicroKit UI](https://github.com/henriquegpb/microkit) | Skill + registry | MIT-licensed skill that audits a React interface for missing interaction feedback, such as async buttons with no pending state or destructive actions with no safeguard, and installs matching accessible components from its shadcn registry. |
 | [free-llm-apis](https://www.skills.sh/mnfst/awesome-free-llm-apis/free-llm-apis) | Skill | Skill that helps a user select an LLM provider with a permanent free tier and configure its API key. |
+| [vibexray](https://github.com/xmpuspus/vibexray/tree/main/skills/vibexray) | Skill | Finds mock data in prototypes and gives the engineer file and line references for the handoff. |
 
 ---
 
