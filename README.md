@@ -760,6 +760,7 @@ Pre-configured projects optimized for vibe coding workflows.
 | [Wasp](https://wasp.sh/) | React + Node | Rails-like full-stack framework for React, Node.js and Prisma, with first-party rule files, skills and plugins for coding agents. |
 | [Kiro Boilerplates](https://github.com/topics/kiro-ide) | Various | Community templates for Amazon Kiro spec-driven development. |
 | [Taskade App Kit Template](https://github.com/taskade/app-kit-template) | Taskade Genesis | MIT-licensed template for a Taskade Genesis app kit: projects, AI agents, automations and app UI as JSON files that you fork, edit and import into a Taskade workspace. |
+| [Claude Code Plugin Marketplace Template](https://github.com/ivan-magda/claude-code-plugin-template) | Claude Code | GitHub template for sharing Claude Code plugins with your team, with an example plugin to copy and GitHub Actions that validate your plugins. |
 
 ---
 
