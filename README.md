@@ -960,6 +960,7 @@ Master the art of talking to AI. [AI Prompt Engineering Guide →](https://www.t
 | [Learn Prompting](https://learnprompting.org/) | Course | Free course that covers the whole topic. |
 | [Prompt Engineering Guide](https://www.promptingguide.ai/) | Guide | Research-backed techniques. |
 | [Brex Prompt Engineering](https://github.com/brexhq/prompt-engineering) | Guide | Real-world production prompts. |
+| [Words for AI prompts](https://stillcuriouscat.com/words/) | Glossary | 200+ terms to put in a prompt, such as "idempotent" or "skeleton screen", each with a picture and an example prompt. |
 
 ### Prompt Tools
 
