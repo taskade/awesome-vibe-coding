@@ -749,6 +749,7 @@ Reusable prompts for common vibe coding tasks.
 | [Fabric Patterns](https://github.com/danielmiessler/fabric) | Framework | AI prompt patterns for coding, writing, and analysis. |
 | [Awesome AI Prompts](https://github.com/shauryagangrade/awesome-ai-prompts) | Collection | Verification-first prompts for AI coding agents: each one makes the agent read the code, run the tests, and show evidence before claiming the task is done. |
 | [Animation Handbook](https://matinmonshizadeh.github.io/animation-handbook/) | Collection | Free, MIT-licensed prompts for 176 web animation techniques, each next to a live demo with a few settings, ready to paste into an AI coding assistant. |
+| [Words for AI prompts](https://stillcuriouscat.com/words/) | Glossary | 200+ terms to put in a prompt, such as "idempotent" or "skeleton screen", each with a picture and an example prompt. |
 
 ### Boilerplates & Starters
 
