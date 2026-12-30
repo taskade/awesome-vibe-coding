@@ -672,6 +672,7 @@ Self-host and customize your vibe coding stack.
 | [Vicoa](https://vicoa.ai) | Python | Agentic IDE | Self-hostable AI orchestrator for running Claude Code, Codex, OpenCode, Gemini, Cursor, Copilot, Kimi, and Hermes from desktop, web, or mobile, with real-time sync, parallel git worktrees, and push notifications. [Source](https://github.com/vicoa-ai/vicoa) |
 | [Kapitsa](https://github.com/nace-ai/kapitsa) | C++ | Local models on Apple silicon | Native inference engine for Macs with OpenAI- and Anthropic-compatible APIs that starts Claude Code, Codex, OpenCode or Pi on a local model in one command. |
 | [Manifest](https://github.com/mnfst/llm-gateway) | TypeScript | AI gateway | Routes requests across provider API keys, AI subscriptions, and local models through an OpenAI- and Anthropic-compatible endpoint with fallback tiers, per-key spending limits, and request logging. |
+| [Verre](https://github.com/EveningStudy/verre) | Rust | Zero-injection agent UI | Native Rust (GPUI) desktop and web client (no Electron, WebView, or Node) that runs your local Claude Code, Codex, OpenCode, and 20+ ACP coding CLIs untouched with raw JSON wire logs, read-only local history search, and phone approvals over LAN or Tailscale. |
 
 ---
 
