@@ -1194,6 +1194,7 @@ Where to learn, share, and get help.
 | [Indie Hackers](https://www.indiehackers.com/) | Web | Founders using AI to build products. |
 | [Product Hunt](https://www.producthunt.com/topics/artificial-intelligence) | Web | Discover new AI tools daily. |
 | [Claude Code Games](https://claudecodegames.com/) | Web | Gallery of browser games made with Claude Code and other coding agents, free to play with no download or account, where makers can submit their own. |
+| [Awesome Vibecoded Apps](https://vibecodedapps.dev) | Web | Browsable list of 80+ apps, games, and CLI tools built with AI coding tools, with links checked weekly, where makers can submit their own. |
 
 ---
 
