@@ -738,6 +738,7 @@ Files and templates that help AI understand your codebase.
 | [Taskade Developer Docs](https://www.taskade.com/docs) | Docs | Official API, MCP, and Taskade Genesis developer documentation. |
 | [agent-provider-configs](https://github.com/henrikdukefoss/agent-provider-configs) | Docs | Copy-paste base URL, key and model configs for 31 coding agents on any OpenAI- or Anthropic-compatible provider. |
 | [Safe Vibe Coding Kit](https://github.com/berkantshn/safe-vibe-coding-kit) | Template | Free, MIT-licensed CLAUDE.md rules and slash commands for non-developers on Claude Code, with a gitleaks scan before every commit and approval before force push or deletions. |
+| [VibeSpec](https://spec.kalvark.com/?lang=en) | Generator | Free, no-sign-in tool that turns a SaaS idea into a SPEC.md, a starter schema + RLS.sql and a pre-launch checklist for login, permissions and payments, ready to paste into an AI coding tool. |
 
 ### Prompt Templates
 
