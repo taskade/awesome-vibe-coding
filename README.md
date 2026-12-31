@@ -439,6 +439,7 @@ Run many coding agents in parallel and keep them coordinated.
 | [agent-manager](https://github.com/wainmann/agent-manager) | Free | Terminal agents on SSH hosts | Local terminal app that runs Claude Code, Codex, OpenCode, Cursor CLI, Kiro CLI and 9 more coding CLIs side by side, each in its own tmux session with live status, locally or on SSH hosts. |
 | [Codealong](https://github.com/codealong/codealong) | Free | Agents you already run | Open-source desktop app that tracks every Claude Code, Codex, OpenCode, Antigravity, and Cursor session already running on your machine by repo, worktree, and PR, with approvals from the MacBook notch, automated draft PR reviews, and multi-machine sync. |
 | [kwant](https://github.com/alexsergivan/kwant) | Open source | Self-hosted team of bots | Self-hosted team of AI bots in one Rust binary (AGPL-3.0, SQLite) where bots hand work over with @mentions, a task only counts as Verified once its check command exits 0, and risky steps wait for approval, including from Telegram. |
+| [Atlarix](https://www.atlarix.dev/) | Hobby plan; Pro $20/month | Claude and GPT on one team | Desktop app, CLI and VS Code extension where a lead model starts up to 8 teammates on Claude and GPT models, and they message each other to work on one problem. |
 
 ---
 
