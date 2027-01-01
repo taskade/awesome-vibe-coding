@@ -738,6 +738,7 @@ Files and templates that help AI understand your codebase.
 | [Taskade Developer Docs](https://www.taskade.com/docs) | Docs | Official API, MCP, and Taskade Genesis developer documentation. |
 | [agent-provider-configs](https://github.com/henrikdukefoss/agent-provider-configs) | Docs | Copy-paste base URL, key and model configs for 31 coding agents on any OpenAI- or Anthropic-compatible provider. |
 | [Safe Vibe Coding Kit](https://github.com/berkantshn/safe-vibe-coding-kit) | Template | Free, MIT-licensed CLAUDE.md rules and slash commands for non-developers on Claude Code, with a gitleaks scan before every commit and approval before force push or deletions. |
+| [NOCTUA MCP Config Generator](https://kkhomej33-netizen.github.io/noctua-open-index/tools/mcp-config-generator.html) | Generator | Browser-local generator that builds ready-to-paste Streamable HTTP and stdio MCP configs for Claude Code CLI, Cursor, VS Code, and Claude Desktop with no signup or telemetry. |
 
 ### Prompt Templates
 
