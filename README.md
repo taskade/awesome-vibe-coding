@@ -270,6 +270,7 @@ Build apps without writing or managing code. Your prompts become live applicatio
 | [Flangapp AI](https://flangapp.com) | One-time licence | Agencies reselling apps | Self-hosted platform where clients turn their websites into native iOS and Android apps by describing what they want, with full source code and white-label branding. |
 | [PlayDrop](https://www.playdrop.ai) | Free tier | Browser game creators | Make a browser game by describing it, or publish one your AI app made, and share it with a link. |
 | [Buildaloo](https://buildaloo.com) | Paid, $14.99/month (free to set up) | Kids 5-12 and their parents | Kids describe a game out loud and get a playable browser game to share by link, with a parent account, no ads and no chat with strangers. |
+| [Momoding](https://momoding.pages.dev/en/) | Free, model fees may apply | Android mini apps and widgets | Build a packing list in chat and check off items from an Android home screen widget that stays in sync with the mini app. |
 
 ### No-Code AI Agent Builders
 
