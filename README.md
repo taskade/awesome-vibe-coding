@@ -631,6 +631,7 @@ Tools that give AI agents persistent memory and context.
 | [ClickHouse Loom](https://github.com/ClickHouse/loom) | Memory linked to code | Open-source, self-hosted MCP server that a team's coding agents share for memory, a code index, document search, decisions and run history; a lesson that names a function stays linked to it and is flagged when that code changes. |
 
 ---
+- **[ChronoVM MCP](https://chronovm.com/docs/mcp)** — Bare-metal Linux 6.12 KVM microVM sandbox cloud for AI coding agents via hosted Streamable HTTP MCP (`https://chronovm.com/mcp`) and `npx -y chronovm-mcp`, with ~12.5 ms public TTI, live RAM+disk forks, 3-way merge, live 32-vCPU scaling, and $0/hr idle freeze ([GitHub](https://github.com/apenugon/chronovm)).
 
 ## Agent Skills
 
