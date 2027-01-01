@@ -413,6 +413,7 @@ Tools for specific coding workflows.
 | [BrewPage](https://brewpage.app) | Free | Publishing from coding agents | Remote MCP server, Claude Code plugin and one-call HTTP API that turn an agent's HTML, Markdown or files into a temporary public HTTPS link, with no signup or API key. |
 | [UI Verify](https://uiverify.ai) | Free tier | Agents that edit UI | Visual testing for coding agents that shows Claude Code, Cursor or Codex a before and after of every screen its change touched, from your Storybook, Playwright or Vitest tests. |
 | [claim-check](https://github.com/Balance0014/claude-code-claim-check) | Free | Verifying agent claims | Claude Code Stop hook that checks the agent's closing claims against the commands that ran in the session and sends the agent back to run the check when the proof is missing. |
+| [T3 Quota Panel](https://github.com/lxwxy62-design/t3code-quota-panel) | Free (MIT) | Multi-agent quota tracking | Zero-dependency sidebar extension for T3 Code and standalone CLI skill tracking rate-limit windows across 20+ coding agents and balances across 26 official billing and relay protocols locally with OS-vault encryption. |
 
 ---
 
