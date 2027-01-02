@@ -313,6 +313,7 @@ Generate code you can own, modify, and deploy anywhere.
 | [Metain](https://metain.dev) | Free tier | Roblox developers | Purpose-built for Roblox Studio. Generates Luau scripts, UI, and animations from natural-language prompts. Browser chat syncs live into Roblox Studio via an open-source plugin. |
 | [Smallwright](https://github.com/Mouhand-Kaddo/smallwright) | Free | Native Android apps | Describe an app in a chat and the phone writes, compiles, signs and installs a native Java/XML Android app, using a model paid for with your own key. |
 | [NoCoder](https://nocoder.codes) | Free tier | Non-technical founders | Builds full-stack web apps from a description, then runs the build and clicks through the app in its own browser before it reports done. |
+| [Vibeminter](https://vibeminter.com/) | Free tier | Native iPhone apps and games | Mac app that draws four screens from a description for you to approve, then runs the Xcode build and the Simulator on your own Mac, so you get a native Swift app with no cloud build. |
 
 ---
 
