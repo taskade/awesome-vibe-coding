@@ -565,6 +565,7 @@ The [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) is an open 
 | Resource | Type | Why It's Awesome |
 |----------|------|------------------|
 | [MCP Specification](https://github.com/modelcontextprotocol/modelcontextprotocol) | Docs | The official protocol specification. Understand how MCP works. |
+| [Artificial Persona Local](https://github.com/Artificial-Persona/artificial-persona-local) | MIT local-first MCP persona server sharing isolated `AGENTS.md`, `SKILL.md` skills, files, and private notes across Claude Code, Cursor, VS Code, and Codex. | MIT |
 | [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk) | SDK | 24k+ stars. Build MCP servers and clients in Python. |
 | [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk) | SDK | 13k+ stars. Build MCP servers and clients in TypeScript. |
 | [MCP Inspector](https://github.com/modelcontextprotocol/inspector) | Tool | Visual testing tool for MCP servers. Debug your integrations. |
